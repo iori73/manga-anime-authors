@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E74C3C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E74C3C;stop-opacity:0.7" />
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="2" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg-gradient)"/>
+  <g>
+    <text x="50%" y="20" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">S</text>
+    <text x="50%" y="68" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">L</text>
+    <text x="50%" y="116" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">A</text>
+    <text x="50%" y="164" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">M</text>
+    <text x="50%" y="212" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)"> </text>
+    <text x="50%" y="260" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">D</text>
+    <text x="50%" y="308" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">U</text>
+    <text x="50%" y="356" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">N</text>
+    <text x="50%" y="404" font-size="36" font-weight="900" fill="white" text-anchor="middle" filter="url(#shadow)">K</text>
+  </g>
+</svg>
