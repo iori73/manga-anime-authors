@@ -1,8 +1,12 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { REGIONS, getRegionForPrefecture } from '../utils/regions';
+import { useLanguage } from '../contexts/LanguageContext';
+import { getTranslation } from '../utils/translations';
+import { translatePrefecture } from '../utils/translationMaps';
 import './AuthorList.css';
 
 export default function AuthorList({ authors, onAuthorSelect, selectedAuthor }) {
+  const { language } = useLanguage();
   const [viewMode, setViewMode] = useState('region'); // 'region' or 'grid'
   const [expandedRegions, setExpandedRegions] = useState([]); // Default all collapsed
   const authorRefs = useRef({});
@@ -61,7 +65,7 @@ export default function AuthorList({ authors, onAuthorSelect, selectedAuthor }) 
           onClick={() => toggleRegion(region.id)}
         >
           <span className="region-title">{region.name}</span>
-          <span className="region-count">{regionAuthors.length}名</span>
+          <span className="region-count">{getTranslation('authorsCount', language, regionAuthors.length)}</span>
           <span className={`region-arrow ${isExpanded ? 'expanded' : ''}`}>▼</span>
         </button>
         
@@ -82,41 +86,47 @@ export default function AuthorList({ authors, onAuthorSelect, selectedAuthor }) 
     );
   };
 
-  const AuthorItem = ({ author, isSelected, onClick, ref }) => (
-    <button
-      ref={ref}
-      className={`author-grid-item ${isSelected ? 'selected' : ''}`}
-      onClick={onClick}
-    >
-      <div className="author-item-content">
-        <div className="author-item-header">
-          <span className={`category-dot ${author.category === 'アニメ監督' ? 'anime' : 'manga'}`}></span>
-          <span className="author-item-name">{author.name}</span>
+  const AuthorItem = ({ author, isSelected, onClick, ref }) => {
+    const displayName = language === 'en' ? author.nameEn : author.name;
+    const displayPrefecture = translatePrefecture(author.prefecture, language);
+    const displayWork = language === 'en' ? author.works[0]?.titleEn : author.works[0]?.title;
+    
+    return (
+      <button
+        ref={ref}
+        className={`author-grid-item ${isSelected ? 'selected' : ''}`}
+        onClick={onClick}
+      >
+        <div className="author-item-content">
+          <div className="author-item-header">
+            <span className={`category-dot ${author.category === 'アニメ監督' ? 'anime' : 'manga'}`}></span>
+            <span className="author-item-name">{displayName}</span>
+          </div>
+          <div className="author-item-meta">
+            <span className="author-item-pref">{displayPrefecture}</span>
+            <span className="author-item-work">{displayWork}</span>
+          </div>
         </div>
-        <div className="author-item-meta">
-          <span className="author-item-pref">{author.prefecture}</span>
-          <span className="author-item-work">{author.works[0]?.title}</span>
-        </div>
-      </div>
-    </button>
-  );
+      </button>
+    );
+  };
 
   return (
     <div className="author-list-container">
       <div className="author-list-header">
-        <h3>作家一覧（{authors.length}名）</h3>
+        <h3>{getTranslation('authorsCountList', language, authors.length)}</h3>
         <div className="view-toggle">
           <button 
             className={`toggle-btn ${viewMode === 'region' ? 'active' : ''}`}
             onClick={() => setViewMode('region')}
           >
-            地域別
+            {getTranslation('byRegion', language)}
           </button>
           <button 
             className={`toggle-btn ${viewMode === 'grid' ? 'active' : ''}`}
             onClick={() => setViewMode('grid')}
           >
-            一覧
+            {getTranslation('list', language)}
           </button>
         </div>
       </div>

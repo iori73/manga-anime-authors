@@ -2,6 +2,7 @@
   {
     "id": 1,
     "name": "手塚治虫",
+    "nameEn": "Osamu Tezuka",
     "nameRomaji": "Tezuka Osamu",
     "birthYear": 1928,
     "deathYear": 1989,
@@ -9,9 +10,9 @@
     "category": "漫画家",
     "activeDecades": ["1940s", "1950s", "1960s", "1970s", "1980s"],
     "works": [
-      {"title": "鉄腕アトム", "titleRomaji": "Tetsuwan Atom", "year": 1952},
-      {"title": "ブラック・ジャック", "titleRomaji": "Black Jack", "year": 1973},
-      {"title": "火の鳥", "titleRomaji": "Hi no Tori", "year": 1967}
+      {"title": "鉄腕アトム", "titleEn": "Astro Boy", "titleRomaji": "Tetsuwan Atom", "year": 1952},
+      {"title": "ブラック・ジャック", "titleEn": "Black Jack", "titleRomaji": "Black Jack", "year": 1973},
+      {"title": "火の鳥", "titleEn": "Phoenix", "titleRomaji": "Hi no Tori", "year": 1967}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/4b/Astro_Boy_%28character%29.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/手塚治虫"
@@ -19,6 +20,7 @@
   {
     "id": 2,
     "name": "鳥山明",
+    "nameEn": "Akira Toriyama",
     "nameRomaji": "Toriyama Akira",
     "birthYear": 1955,
     "deathYear": 2024,
@@ -26,8 +28,8 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "ドラゴンボール", "titleRomaji": "Dragon Ball", "year": 1984},
-      {"title": "Dr.スランプ", "titleRomaji": "Dr. Slump", "year": 1980}
+      {"title": "ドラゴンボール", "titleEn": "Dragon Ball", "titleRomaji": "Dragon Ball", "year": 1984},
+      {"title": "Dr.スランプ", "titleEn": "Dr. Slump", "titleRomaji": "Dr. Slump", "year": 1980}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/Dragon_Ball_Z_logo.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/鳥山明"
@@ -35,6 +37,7 @@
   {
     "id": 3,
     "name": "宮崎駿",
+    "nameEn": "Hayao Miyazaki",
     "nameRomaji": "Miyazaki Hayao",
     "birthYear": 1941,
     "deathYear": null,
@@ -42,9 +45,9 @@
     "category": "アニメ監督",
     "activeDecades": ["1970s", "1980s", "1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "となりのトトロ", "titleRomaji": "Tonari no Totoro", "year": 1988},
-      {"title": "千と千尋の神隠し", "titleRomaji": "Sen to Chihiro no Kamikakushi", "year": 2001},
-      {"title": "風の谷のナウシカ", "titleRomaji": "Kaze no Tani no Nausicaa", "year": 1984}
+      {"title": "となりのトトロ", "titleEn": "My Neighbor Totoro", "titleRomaji": "Tonari no Totoro", "year": 1988},
+      {"title": "千と千尋の神隠し", "titleEn": "Spirited Away", "titleRomaji": "Sen to Chihiro no Kamikakushi", "year": 2001},
+      {"title": "風の谷のナウシカ", "titleEn": "Nausicaä of the Valley of the Wind", "titleRomaji": "Kaze no Tani no Nausicaa", "year": 1984}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/02/Totoro_and_his_friends.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/宮崎駿"
@@ -52,6 +55,7 @@
   {
     "id": 4,
     "name": "尾田栄一郎",
+    "nameEn": "Eiichiro Oda",
     "nameRomaji": "Oda Eiichiro",
     "birthYear": 1975,
     "deathYear": null,
@@ -59,7 +63,7 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "ONE PIECE", "titleRomaji": "One Piece", "year": 1997}
+      {"title": "ONE PIECE", "titleEn": "One Piece", "titleRomaji": "One Piece", "year": 1997}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/尾田栄一郎"
@@ -67,6 +71,7 @@
   {
     "id": 5,
     "name": "井上雄彦",
+    "nameEn": "Takehiko Inoue",
     "nameRomaji": "Inoue Takehiko",
     "birthYear": 1967,
     "deathYear": null,
@@ -74,9 +79,9 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s"],
     "works": [
-      {"title": "SLAM DUNK", "titleRomaji": "Slam Dunk", "year": 1990},
-      {"title": "バガボンド", "titleRomaji": "Vagabond", "year": 1998},
-      {"title": "リアル", "titleRomaji": "Real", "year": 1999}
+      {"title": "SLAM DUNK", "titleEn": "Slam Dunk", "titleRomaji": "Slam Dunk", "year": 1990},
+      {"title": "バガボンド", "titleEn": "Vagabond", "titleRomaji": "Vagabond", "year": 1998},
+      {"title": "リアル", "titleEn": "Real", "titleRomaji": "Real", "year": 1999}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/47/Slam_Dunk_manga_volume_1_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/井上雄彦"
@@ -84,6 +89,7 @@
   {
     "id": 6,
     "name": "荒木飛呂彦",
+    "nameEn": "Hirohiko Araki",
     "nameRomaji": "Araki Hirohiko",
     "birthYear": 1960,
     "deathYear": null,
@@ -91,7 +97,7 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "ジョジョの奇妙な冒険", "titleRomaji": "JoJo no Kimyou na Bouken", "year": 1987}
+      {"title": "ジョジョの奇妙な冒険", "titleEn": "JoJo's Bizarre Adventure", "titleRomaji": "JoJo no Kimyou na Bouken", "year": 1987}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/76/JoJo%27s_Bizarre_Adventure%2C_Volume_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/荒木飛呂彦"
@@ -99,6 +105,7 @@
   {
     "id": 7,
     "name": "高橋留美子",
+    "nameEn": "Rumiko Takahashi",
     "nameRomaji": "Takahashi Rumiko",
     "birthYear": 1957,
     "deathYear": null,
@@ -106,9 +113,9 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "うる星やつら", "titleRomaji": "Urusei Yatsura", "year": 1978},
-      {"title": "らんま1/2", "titleRomaji": "Ranma 1/2", "year": 1987},
-      {"title": "犬夜叉", "titleRomaji": "Inuyasha", "year": 1996}
+      {"title": "うる星やつら", "titleEn": "Urusei Yatsura", "titleRomaji": "Urusei Yatsura", "year": 1978},
+      {"title": "らんま1/2", "titleEn": "Ranma ½", "titleRomaji": "Ranma 1/2", "year": 1987},
+      {"title": "犬夜叉", "titleEn": "Inuyasha", "titleRomaji": "Inuyasha", "year": 1996}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/bc/Urusei_Yatsura_tankobon_vol1_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/高橋留美子"
@@ -116,6 +123,7 @@
   {
     "id": 8,
     "name": "藤子・F・不二雄",
+    "nameEn": "Fujiko F. Fujio",
     "nameRomaji": "Fujiko F. Fujio",
     "birthYear": 1933,
     "deathYear": 1996,
@@ -123,8 +131,8 @@
     "category": "漫画家",
     "activeDecades": ["1950s", "1960s", "1970s", "1980s", "1990s"],
     "works": [
-      {"title": "ドラえもん", "titleRomaji": "Doraemon", "year": 1969},
-      {"title": "パーマン", "titleRomaji": "Perman", "year": 1967}
+      {"title": "ドラえもん", "titleEn": "Doraemon", "titleRomaji": "Doraemon", "year": 1969},
+      {"title": "パーマン", "titleEn": "Perman", "titleRomaji": "Perman", "year": 1967}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/藤子・F・不二雄"
@@ -132,6 +140,7 @@
   {
     "id": 9,
     "name": "冨樫義博",
+    "nameEn": "Yoshihiro Togashi",
     "nameRomaji": "Togashi Yoshihiro",
     "birthYear": 1966,
     "deathYear": null,
@@ -139,8 +148,8 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "幽☆遊☆白書", "titleRomaji": "Yu Yu Hakusho", "year": 1990},
-      {"title": "HUNTER×HUNTER", "titleRomaji": "Hunter x Hunter", "year": 1998}
+      {"title": "幽☆遊☆白書", "titleEn": "Yu Yu Hakusho", "titleRomaji": "Yu Yu Hakusho", "year": 1990},
+      {"title": "HUNTER×HUNTER", "titleEn": "Hunter × Hunter", "titleRomaji": "Hunter x Hunter", "year": 1998}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/5f/Hunter_x_hunter_manga_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/冨樫義博"
@@ -148,6 +157,7 @@
   {
     "id": 10,
     "name": "岸本斉史",
+    "nameEn": "Masashi Kishimoto",
     "nameRomaji": "Kishimoto Masashi",
     "birthYear": 1974,
     "deathYear": null,
@@ -155,7 +165,7 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s"],
     "works": [
-      {"title": "NARUTO -ナルト-", "titleRomaji": "Naruto", "year": 1999}
+      {"title": "NARUTO -ナルト-", "titleEn": "Naruto", "titleRomaji": "Naruto", "year": 1999}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/岸本斉史"
@@ -163,6 +173,7 @@
   {
     "id": 11,
     "name": "久保帯人",
+    "nameEn": "Tite Kubo",
     "nameRomaji": "Kubo Tite",
     "birthYear": 1977,
     "deathYear": null,
@@ -170,7 +181,7 @@
     "category": "漫画家",
     "activeDecades": ["2000s", "2010s", "2020s"],
     "works": [
-      {"title": "BLEACH", "titleRomaji": "Bleach", "year": 2001}
+      {"title": "BLEACH", "titleEn": "Bleach", "titleRomaji": "Bleach", "year": 2001}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/72/Bleachanime.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/久保帯人"
@@ -178,6 +189,7 @@
   {
     "id": 12,
     "name": "諫山創",
+    "nameEn": "Hajime Isayama",
     "nameRomaji": "Isayama Hajime",
     "birthYear": 1986,
     "deathYear": null,
@@ -185,7 +197,7 @@
     "category": "漫画家",
     "activeDecades": ["2000s", "2010s", "2020s"],
     "works": [
-      {"title": "進撃の巨人", "titleRomaji": "Shingeki no Kyojin", "year": 2009}
+      {"title": "進撃の巨人", "titleEn": "Attack on Titan", "titleRomaji": "Shingeki no Kyojin", "year": 2009}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Shingeki_no_Kyojin_manga_volume_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/諫山創"
@@ -193,6 +205,7 @@
   {
     "id": 13,
     "name": "藤本タツキ",
+    "nameEn": "Tatsuki Fujimoto",
     "nameRomaji": "Fujimoto Tatsuki",
     "birthYear": 1992,
     "deathYear": null,
@@ -200,8 +213,8 @@
     "category": "漫画家",
     "activeDecades": ["2010s", "2020s"],
     "works": [
-      {"title": "チェンソーマン", "titleRomaji": "Chainsaw Man", "year": 2018},
-      {"title": "ファイアパンチ", "titleRomaji": "Fire Punch", "year": 2016}
+      {"title": "チェンソーマン", "titleEn": "Chainsaw Man", "titleRomaji": "Chainsaw Man", "year": 2018},
+      {"title": "ファイアパンチ", "titleEn": "Fire Punch", "titleRomaji": "Fire Punch", "year": 2016}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/24/Chainsawman.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/藤本タツキ"
@@ -209,6 +222,7 @@
   {
     "id": 14,
     "name": "吾峠呼世晴",
+    "nameEn": "Koyoharu Gotouge",
     "nameRomaji": "Gotoge Koyoharu",
     "birthYear": 1989,
     "deathYear": null,
@@ -216,7 +230,7 @@
     "category": "漫画家",
     "activeDecades": ["2010s", "2020s"],
     "works": [
-      {"title": "鬼滅の刃", "titleRomaji": "Kimetsu no Yaiba", "year": 2016}
+      {"title": "鬼滅の刃", "titleEn": "Demon Slayer: Kimetsu no Yaiba", "titleRomaji": "Kimetsu no Yaiba", "year": 2016}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/09/Demon_Slayer_-_Kimetsu_no_Yaiba%2C_volume_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/吾峠呼世晴"
@@ -224,6 +238,7 @@
   {
     "id": 15,
     "name": "芥見下々",
+    "nameEn": "Gege Akutami",
     "nameRomaji": "Akutami Gege",
     "birthYear": 1992,
     "deathYear": null,
@@ -231,7 +246,7 @@
     "category": "漫画家",
     "activeDecades": ["2010s", "2020s"],
     "works": [
-      {"title": "呪術廻戦", "titleRomaji": "Jujutsu Kaisen", "year": 2018}
+      {"title": "呪術廻戦", "titleEn": "Jujutsu Kaisen", "titleRomaji": "Jujutsu Kaisen", "year": 2018}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/46/Jujutsu_kaisen.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/芥見下々"
@@ -239,6 +254,7 @@
   {
     "id": 16,
     "name": "青山剛昌",
+    "nameEn": "Gosho Aoyama",
     "nameRomaji": "Aoyama Gosho",
     "birthYear": 1963,
     "deathYear": null,
@@ -246,7 +262,7 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "名探偵コナン", "titleRomaji": "Meitantei Conan", "year": 1994}
+      {"title": "名探偵コナン", "titleEn": "Detective Conan", "titleRomaji": "Meitantei Conan", "year": 1994}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/15/Detective_Conan_Volume_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/青山剛昌"
@@ -254,6 +270,7 @@
   {
     "id": 17,
     "name": "あだち充",
+    "nameEn": "Mitsuru Adachi",
     "nameRomaji": "Adachi Mitsuru",
     "birthYear": 1951,
     "deathYear": null,
@@ -261,8 +278,8 @@
     "category": "漫画家",
     "activeDecades": ["1970s", "1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "タッチ", "titleRomaji": "Touch", "year": 1981},
-      {"title": "H2", "titleRomaji": "H2", "year": 1992}
+      {"title": "タッチ", "titleEn": "Touch", "titleRomaji": "Touch", "year": 1981},
+      {"title": "H2", "titleEn": "H2", "titleRomaji": "H2", "year": 1992}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/d7/Touch_manga_vol1_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/あだち充"
@@ -270,6 +287,7 @@
   {
     "id": 18,
     "name": "高橋陽一",
+    "nameEn": "Yoichi Takahashi",
     "nameRomaji": "Takahashi Yoichi",
     "birthYear": 1960,
     "deathYear": null,
@@ -277,7 +295,7 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "キャプテン翼", "titleRomaji": "Captain Tsubasa", "year": 1981}
+      {"title": "キャプテン翼", "titleEn": "Captain Tsubasa", "titleRomaji": "Captain Tsubasa", "year": 1981}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/Captain_Tsubasa_volume_1_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/高橋陽一"
@@ -285,6 +303,7 @@
   {
     "id": 19,
     "name": "車田正美",
+    "nameEn": "Masami Kurumada",
     "nameRomaji": "Kurumada Masami",
     "birthYear": 1953,
     "deathYear": null,
@@ -292,8 +311,8 @@
     "category": "漫画家",
     "activeDecades": ["1970s", "1980s", "1990s", "2000s"],
     "works": [
-      {"title": "聖闘士星矢", "titleRomaji": "Saint Seiya", "year": 1986},
-      {"title": "リングにかけろ", "titleRomaji": "Ring ni Kakero", "year": 1977}
+      {"title": "聖闘士星矢", "titleEn": "Saint Seiya", "titleRomaji": "Saint Seiya", "year": 1986},
+      {"title": "リングにかけろ", "titleEn": "Ring ni Kakero", "titleRomaji": "Ring ni Kakero", "year": 1977}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/8f/Saint_Seiya_vol1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/車田正美"
@@ -301,6 +320,7 @@
   {
     "id": 20,
     "name": "武内直子",
+    "nameEn": "Naoko Takeuchi",
     "nameRomaji": "Takeuchi Naoko",
     "birthYear": 1967,
     "deathYear": null,
@@ -308,7 +328,7 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s"],
     "works": [
-      {"title": "美少女戦士セーラームーン", "titleRomaji": "Bishoujo Senshi Sailor Moon", "year": 1991}
+      {"title": "美少女戦士セーラームーン", "titleEn": "Sailor Moon", "titleRomaji": "Bishoujo Senshi Sailor Moon", "year": 1991}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/13/Sailor_Moon_manga_vol_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/武内直子"
@@ -316,6 +336,7 @@
   {
     "id": 21,
     "name": "CLAMP",
+    "nameEn": "CLAMP",
     "nameRomaji": "CLAMP",
     "birthYear": 1989,
     "deathYear": null,
@@ -323,8 +344,8 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s"],
     "works": [
-      {"title": "カードキャプターさくら", "titleRomaji": "Cardcaptor Sakura", "year": 1996},
-      {"title": "×××HOLiC", "titleRomaji": "xxxHOLiC", "year": 2003}
+      {"title": "カードキャプターさくら", "titleEn": "Cardcaptor Sakura", "titleRomaji": "Cardcaptor Sakura", "year": 1996},
+      {"title": "×××HOLiC", "titleEn": "xxxHOLiC", "titleRomaji": "xxxHOLiC", "year": 2003}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/cd/Cardcaptor_Sakura_vol1_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/CLAMP"
@@ -332,6 +353,7 @@
   {
     "id": 22,
     "name": "浦沢直樹",
+    "nameEn": "Naoki Urasawa",
     "nameRomaji": "Urasawa Naoki",
     "birthYear": 1960,
     "deathYear": null,
@@ -339,8 +361,8 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "MONSTER", "titleRomaji": "Monster", "year": 1994},
-      {"title": "20世紀少年", "titleRomaji": "20th Century Boys", "year": 1999}
+      {"title": "MONSTER", "titleEn": "Monster", "titleRomaji": "Monster", "year": 1994},
+      {"title": "20世紀少年", "titleEn": "20th Century Boys", "titleRomaji": "20th Century Boys", "year": 1999}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/5a/Monster_manga_volume_1_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/浦沢直樹"
@@ -348,6 +370,7 @@
   {
     "id": 23,
     "name": "三浦建太郎",
+    "nameEn": "Kentaro Miura",
     "nameRomaji": "Miura Kentaro",
     "birthYear": 1966,
     "deathYear": 2021,
@@ -355,7 +378,7 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "ベルセルク", "titleRomaji": "Berserk", "year": 1989}
+      {"title": "ベルセルク", "titleEn": "Berserk", "titleRomaji": "Berserk", "year": 1989}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Berserk_manga_vol_1.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/三浦建太郎"
@@ -363,6 +386,7 @@
   {
     "id": 24,
     "name": "北条司",
+    "nameEn": "Tsukasa Hojo",
     "nameRomaji": "Hojo Tsukasa",
     "birthYear": 1959,
     "deathYear": null,
@@ -370,8 +394,8 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s"],
     "works": [
-      {"title": "シティーハンター", "titleRomaji": "City Hunter", "year": 1985},
-      {"title": "キャッツ♥アイ", "titleRomaji": "Cat's Eye", "year": 1981}
+      {"title": "シティーハンター", "titleEn": "City Hunter", "titleRomaji": "City Hunter", "year": 1985},
+      {"title": "キャッツ♥アイ", "titleEn": "Cat's Eye", "titleRomaji": "Cat's Eye", "year": 1981}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a9/CityHunter_vol1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/北条司"
@@ -379,6 +403,7 @@
   {
     "id": 25,
     "name": "原哲夫",
+    "nameEn": "Tetsuo Hara",
     "nameRomaji": "Hara Tetsuo",
     "birthYear": 1961,
     "deathYear": null,
@@ -386,7 +411,7 @@
     "category": "漫画家",
     "activeDecades": ["1980s", "1990s", "2000s"],
     "works": [
-      {"title": "北斗の拳", "titleRomaji": "Hokuto no Ken", "year": 1983}
+      {"title": "北斗の拳", "titleEn": "Fist of the North Star", "titleRomaji": "Hokuto no Ken", "year": 1983}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/3c/Hokuto_no_Ken_manga_vol._1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/原哲夫"
@@ -394,6 +419,7 @@
   {
     "id": 26,
     "name": "空知英秋",
+    "nameEn": "Hideaki Sorachi",
     "nameRomaji": "Sorachi Hideaki",
     "birthYear": 1979,
     "deathYear": null,
@@ -401,7 +427,7 @@
     "category": "漫画家",
     "activeDecades": ["2000s", "2010s"],
     "works": [
-      {"title": "銀魂", "titleRomaji": "Gintama", "year": 2003}
+      {"title": "銀魂", "titleEn": "Gintama", "titleRomaji": "Gintama", "year": 2003}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/ef/Gintama_manga_vol_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/空知英秋"
@@ -409,6 +435,7 @@
   {
     "id": 27,
     "name": "荒川弘",
+    "nameEn": "Hiromu Arakawa",
     "nameRomaji": "Arakawa Hiromu",
     "birthYear": 1973,
     "deathYear": null,
@@ -416,8 +443,8 @@
     "category": "漫画家",
     "activeDecades": ["2000s", "2010s"],
     "works": [
-      {"title": "鋼の錬金術師", "titleRomaji": "Hagane no Renkinjutsushi", "year": 2001},
-      {"title": "銀の匙 Silver Spoon", "titleRomaji": "Gin no Saji", "year": 2011}
+      {"title": "鋼の錬金術師", "titleEn": "Fullmetal Alchemist", "titleRomaji": "Hagane no Renkinjutsushi", "year": 2001},
+      {"title": "銀の匙 Silver Spoon", "titleEn": "Silver Spoon", "titleRomaji": "Gin no Saji", "year": 2011}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/41/Fmavol1.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/荒川弘"
@@ -425,6 +452,7 @@
   {
     "id": 28,
     "name": "大友克洋",
+    "nameEn": "Katsuhiro Otomo",
     "nameRomaji": "Otomo Katsuhiro",
     "birthYear": 1954,
     "deathYear": null,
@@ -432,7 +460,7 @@
     "category": "漫画家",
     "activeDecades": ["1970s", "1980s", "1990s", "2000s"],
     "works": [
-      {"title": "AKIRA", "titleRomaji": "Akira", "year": 1982}
+      {"title": "AKIRA", "titleEn": "Akira", "titleRomaji": "Akira", "year": 1982}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/1f/Akira_%28manga%29_vol_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/大友克洋"
@@ -440,6 +468,7 @@
   {
     "id": 29,
     "name": "高畑勲",
+    "nameEn": "Isao Takahata",
     "nameRomaji": "Takahata Isao",
     "birthYear": 1935,
     "deathYear": 2018,
@@ -447,8 +476,8 @@
     "category": "アニメ監督",
     "activeDecades": ["1960s", "1970s", "1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "火垂るの墓", "titleRomaji": "Hotaru no Haka", "year": 1988},
-      {"title": "おもひでぽろぽろ", "titleRomaji": "Omohide Poro Poro", "year": 1991}
+      {"title": "火垂るの墓", "titleEn": "Grave of the Fireflies", "titleRomaji": "Hotaru no Haka", "year": 1988},
+      {"title": "おもひでぽろぽろ", "titleEn": "Only Yesterday", "titleRomaji": "Omohide Poro Poro", "year": 1991}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grave_of_the_Fireflies_Japanese_poster.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/高畑勲"
@@ -456,6 +485,7 @@
   {
     "id": 30,
     "name": "庵野秀明",
+    "nameEn": "Hideaki Anno",
     "nameRomaji": "Anno Hideaki",
     "birthYear": 1960,
     "deathYear": null,
@@ -463,8 +493,8 @@
     "category": "アニメ監督",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s", "2020s"],
     "works": [
-      {"title": "新世紀エヴァンゲリオン", "titleRomaji": "Shin Seiki Evangelion", "year": 1995},
-      {"title": "シン・ゴジラ", "titleRomaji": "Shin Gojira", "year": 2016}
+      {"title": "新世紀エヴァンゲリオン", "titleEn": "Neon Genesis Evangelion", "titleRomaji": "Shin Seiki Evangelion", "year": 1995},
+      {"title": "シン・ゴジラ", "titleEn": "Shin Godzilla", "titleRomaji": "Shin Gojira", "year": 2016}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/eb/Neon_Genesis_Evangelion_%28DVD_box_set%29.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/庵野秀明"
@@ -472,6 +502,7 @@
   {
     "id": 31,
     "name": "押井守",
+    "nameEn": "Mamoru Oshii",
     "nameRomaji": "Oshii Mamoru",
     "birthYear": 1951,
     "deathYear": null,
@@ -479,7 +510,7 @@
     "category": "アニメ監督",
     "activeDecades": ["1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "攻殻機動隊", "titleRomaji": "Koukaku Kidoutai", "year": 1995}
+      {"title": "攻殻機動隊", "titleEn": "Ghost in the Shell", "titleRomaji": "Koukaku Kidoutai", "year": 1995}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/GITS-poster.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/押井守"
@@ -487,6 +518,7 @@
   {
     "id": 32,
     "name": "今敏",
+    "nameEn": "Satoshi Kon",
     "nameRomaji": "Kon Satoshi",
     "birthYear": 1963,
     "deathYear": 2010,
@@ -494,9 +526,9 @@
     "category": "アニメ監督",
     "activeDecades": ["1990s", "2000s"],
     "works": [
-      {"title": "パーフェクトブルー", "titleRomaji": "Perfect Blue", "year": 1997},
-      {"title": "千年女優", "titleRomaji": "Sennen Joyuu", "year": 2001},
-      {"title": "パプリカ", "titleRomaji": "Paprika", "year": 2006}
+      {"title": "パーフェクトブルー", "titleEn": "Perfect Blue", "titleRomaji": "Perfect Blue", "year": 1997},
+      {"title": "千年女優", "titleEn": "Millennium Actress", "titleRomaji": "Sennen Joyuu", "year": 2001},
+      {"title": "パプリカ", "titleEn": "Paprika", "titleRomaji": "Paprika", "year": 2006}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/2a/Perfect_Blue_Japanese_poster.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/今敏"
@@ -504,6 +536,7 @@
   {
     "id": 33,
     "name": "新海誠",
+    "nameEn": "Makoto Shinkai",
     "nameRomaji": "Shinkai Makoto",
     "birthYear": 1973,
     "deathYear": null,
@@ -511,9 +544,9 @@
     "category": "アニメ監督",
     "activeDecades": ["2000s", "2010s", "2020s"],
     "works": [
-      {"title": "君の名は。", "titleRomaji": "Kimi no Na wa.", "year": 2016},
-      {"title": "天気の子", "titleRomaji": "Tenki no Ko", "year": 2019},
-      {"title": "すずめの戸締まり", "titleRomaji": "Suzume no Tojimari", "year": 2022}
+      {"title": "君の名は。", "titleEn": "Your Name", "titleRomaji": "Kimi no Na wa.", "year": 2016},
+      {"title": "天気の子", "titleEn": "Weathering with You", "titleRomaji": "Tenki no Ko", "year": 2019},
+      {"title": "すずめの戸締まり", "titleEn": "Suzume", "titleRomaji": "Suzume no Tojimari", "year": 2022}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/0b/Your_Name_poster.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/新海誠"
@@ -521,6 +554,7 @@
   {
     "id": 34,
     "name": "細田守",
+    "nameEn": "Mamoru Hosoda",
     "nameRomaji": "Hosoda Mamoru",
     "birthYear": 1967,
     "deathYear": null,
@@ -528,9 +562,9 @@
     "category": "アニメ監督",
     "activeDecades": ["2000s", "2010s", "2020s"],
     "works": [
-      {"title": "時をかける少女", "titleRomaji": "Toki wo Kakeru Shoujo", "year": 2006},
-      {"title": "サマーウォーズ", "titleRomaji": "Summer Wars", "year": 2009},
-      {"title": "竜とそばかすの姫", "titleRomaji": "Ryuu to Sobakasu no Hime", "year": 2021}
+      {"title": "時をかける少女", "titleEn": "The Girl Who Leapt Through Time", "titleRomaji": "Toki wo Kakeru Shoujo", "year": 2006},
+      {"title": "サマーウォーズ", "titleEn": "Summer Wars", "titleRomaji": "Summer Wars", "year": 2009},
+      {"title": "竜とそばかすの姫", "titleEn": "Belle", "titleRomaji": "Ryuu to Sobakasu no Hime", "year": 2021}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/7d/The_Girl_Who_Leapt_Through_Time_poster.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/細田守"
@@ -538,6 +572,7 @@
   {
     "id": 35,
     "name": "萩尾望都",
+    "nameEn": "Moto Hagio",
     "nameRomaji": "Hagio Moto",
     "birthYear": 1949,
     "deathYear": null,
@@ -545,8 +580,8 @@
     "category": "漫画家",
     "activeDecades": ["1970s", "1980s", "1990s", "2000s", "2010s"],
     "works": [
-      {"title": "ポーの一族", "titleRomaji": "Poe no Ichizoku", "year": 1972},
-      {"title": "11人いる!", "titleRomaji": "11-nin Iru!", "year": 1975}
+      {"title": "ポーの一族", "titleEn": "The Poe Clan", "titleRomaji": "Poe no Ichizoku", "year": 1972},
+      {"title": "11人いる!", "titleEn": "They Were Eleven", "titleRomaji": "11-nin Iru!", "year": 1975}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/Poe_no_ichizoku_manga_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/萩尾望都"
@@ -554,6 +589,7 @@
   {
     "id": 36,
     "name": "矢沢あい",
+    "nameEn": "Ai Yazawa",
     "nameRomaji": "Yazawa Ai",
     "birthYear": 1967,
     "deathYear": null,
@@ -561,8 +597,8 @@
     "category": "漫画家",
     "activeDecades": ["1990s", "2000s"],
     "works": [
-      {"title": "NANA", "titleRomaji": "Nana", "year": 2000},
-      {"title": "天使なんかじゃない", "titleRomaji": "Tenshi Nanka ja Nai", "year": 1991}
+      {"title": "NANA", "titleEn": "Nana", "titleRomaji": "Nana", "year": 2000},
+      {"title": "天使なんかじゃない", "titleEn": "Paradise Kiss", "titleRomaji": "Tenshi Nanka ja Nai", "year": 1991}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/b8/Nanamanga.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/矢沢あい"
@@ -570,6 +606,7 @@
   {
     "id": 37,
     "name": "羽海野チカ",
+    "nameEn": "Chica Umino",
     "nameRomaji": "Umino Chika",
     "birthYear": 1966,
     "deathYear": null,
@@ -577,8 +614,8 @@
     "category": "漫画家",
     "activeDecades": ["2000s", "2010s"],
     "works": [
-      {"title": "ハチミツとクローバー", "titleRomaji": "Hachimitsu to Clover", "year": 2000},
-      {"title": "3月のライオン", "titleRomaji": "3-gatsu no Lion", "year": 2007}
+      {"title": "ハチミツとクローバー", "titleEn": "Honey and Clover", "titleRomaji": "Hachimitsu to Clover", "year": 2000},
+      {"title": "3月のライオン", "titleEn": "March Comes in Like a Lion", "titleRomaji": "3-gatsu no Lion", "year": 2007}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/e8/Honey_and_Clover_Manga_v01_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/羽海野チカ"
@@ -586,6 +623,7 @@
   {
     "id": 38,
     "name": "ONE",
+    "nameEn": "ONE",
     "nameRomaji": "ONE",
     "birthYear": 1986,
     "deathYear": null,
@@ -593,8 +631,8 @@
     "category": "漫画家",
     "activeDecades": ["2010s", "2020s"],
     "works": [
-      {"title": "ワンパンマン", "titleRomaji": "One Punch Man", "year": 2009},
-      {"title": "モブサイコ100", "titleRomaji": "Mob Psycho 100", "year": 2012}
+      {"title": "ワンパンマン", "titleEn": "One-Punch Man", "titleRomaji": "One Punch Man", "year": 2009},
+      {"title": "モブサイコ100", "titleEn": "Mob Psycho 100", "titleRomaji": "Mob Psycho 100", "year": 2012}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c3/OnePunchMan_manga_cover.png",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/ONE_(漫画家)"
@@ -602,6 +640,7 @@
   {
     "id": 39,
     "name": "永井豪",
+    "nameEn": "Go Nagai",
     "nameRomaji": "Nagai Go",
     "birthYear": 1945,
     "deathYear": null,
@@ -609,9 +648,9 @@
     "category": "漫画家",
     "activeDecades": ["1970s", "1980s", "1990s", "2000s"],
     "works": [
-      {"title": "マジンガーZ", "titleRomaji": "Mazinger Z", "year": 1972},
-      {"title": "デビルマン", "titleRomaji": "Devilman", "year": 1972},
-      {"title": "キューティーハニー", "titleRomaji": "Cutie Honey", "year": 1973}
+      {"title": "マジンガーZ", "titleEn": "Mazinger Z", "titleRomaji": "Mazinger Z", "year": 1972},
+      {"title": "デビルマン", "titleEn": "Devilman", "titleRomaji": "Devilman", "year": 1972},
+      {"title": "キューティーハニー", "titleEn": "Cutie Honey", "titleRomaji": "Cutie Honey", "year": 1973}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/4e/Devilman_manga_cover.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/永井豪"
@@ -619,6 +658,7 @@
   {
     "id": 40,
     "name": "松本零士",
+    "nameEn": "Leiji Matsumoto",
     "nameRomaji": "Matsumoto Leiji",
     "birthYear": 1938,
     "deathYear": 2023,
@@ -626,11 +666,10 @@
     "category": "漫画家",
     "activeDecades": ["1960s", "1970s", "1980s", "1990s", "2000s"],
     "works": [
-      {"title": "宇宙戦艦ヤマト", "titleRomaji": "Uchuu Senkan Yamato", "year": 1974},
-      {"title": "銀河鉄道999", "titleRomaji": "Ginga Tetsudou 999", "year": 1977}
+      {"title": "宇宙戦艦ヤマト", "titleEn": "Space Battleship Yamato", "titleRomaji": "Uchuu Senkan Yamato", "year": 1974},
+      {"title": "銀河鉄道999", "titleEn": "Galaxy Express 999", "titleRomaji": "Ginga Tetsudou 999", "year": 1977}
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/39/Galaxy_Express_999_manga_vol_1.jpg",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/松本零士"
   }
 ]
-

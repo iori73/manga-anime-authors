@@ -1,5 +1,14 @@
+import { useLanguage } from '../contexts/LanguageContext';
+import { getTranslation } from '../utils/translations';
+import { translatePrefecture, translateCategory } from '../utils/translationMaps';
+
 export default function AuthorCard({ author, onClose }) {
+  const { language } = useLanguage();
+  
   if (!author) return null;
+  
+  const displayName = language === 'en' ? author.nameEn : author.name;
+  const displayCategory = translateCategory(author.category, language);
 
   const getDecadeFromYear = (year) => {
     const decade = Math.floor(year / 10) * 10;
@@ -60,41 +69,44 @@ export default function AuthorCard({ author, onClose }) {
             </div>
           </div>
           <div className="author-info">
-            <h2 className="author-name">{author.name}</h2>
+            <h2 className="author-name">{displayName}</h2>
             <p className="author-name-romaji">{author.nameRomaji}</p>
             <span className={`author-category ${author.category === 'アニメ監督' ? 'anime' : 'manga'}`}>
-              {author.category}
+              {displayCategory}
             </span>
           </div>
         </div>
 
         <div className="author-details">
           <div className="detail-row">
-            <span className="detail-label">出身地</span>
-            <span className="detail-value">{author.prefecture}</span>
+            <span className="detail-label">{getTranslation('birthPlace', language)}</span>
+            <span className="detail-value">{translatePrefecture(author.prefecture, language)}</span>
           </div>
           <div className="detail-row">
-            <span className="detail-label">生年</span>
+            <span className="detail-label">{getTranslation('birthYear', language)}</span>
             <span className="detail-value">
-              {author.birthYear}年
-              {author.deathYear && ` - ${author.deathYear}年`}
+              {getTranslation('year', language, author.birthYear)}
+              {author.deathYear && ` - ${getTranslation('year', language, author.deathYear)}`}
             </span>
           </div>
           <div className="detail-row">
-            <span className="detail-label">活動年代</span>
+            <span className="detail-label">{getTranslation('activeDecades', language)}</span>
             <span className="detail-value">{author.activeDecades.join(', ')}</span>
           </div>
         </div>
 
         <div className="author-works">
-          <h3 className="works-title">代表作</h3>
+          <h3 className="works-title">{getTranslation('masterpieces', language)}</h3>
           <ul className="works-list">
-            {author.works.map((work, index) => (
-              <li key={index} className="work-item">
-                <span className="work-title">{work.title}</span>
-                <span className="work-year">{work.year}年</span>
-              </li>
-            ))}
+            {author.works.map((work, index) => {
+              const displayTitle = language === 'en' ? work.titleEn : work.title;
+              return (
+                <li key={index} className="work-item">
+                  <span className="work-title">{displayTitle}</span>
+                  <span className="work-year">{getTranslation('year', language, work.year)}</span>
+                </li>
+              );
+            })}
           </ul>
         </div>
 
@@ -105,7 +117,7 @@ export default function AuthorCard({ author, onClose }) {
             rel="noopener noreferrer"
             className="wikipedia-link"
           >
-            Wikipediaで詳細を見る →
+            {getTranslation('viewWikipedia', language)}
           </a>
         </div>
       </div>

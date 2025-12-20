@@ -1,9 +1,19 @@
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
+import { useLanguage } from '../contexts/LanguageContext';
+import { getTranslation } from '../utils/translations';
 
 const DECADES = ['1920s', '1930s', '1940s', '1950s', '1960s', '1970s', '1980s', '1990s', '2000s', '2010s', '2020s'];
-const CATEGORIES = ['すべて', '漫画家', 'アニメ監督'];
 
 export default function FilterPanel({ filters, onFilterChange }) {
+  const { language } = useLanguage();
+  
+  const CATEGORIES = useMemo(() => {
+    if (language === 'ja') {
+      return ['すべて', '漫画家', 'アニメ監督'];
+    } else {
+      return ['All', '漫画家', 'アニメ監督']; // Keep Japanese category names for filtering
+    }
+  }, [language]);
   const [showDecadeDropdown, setShowDecadeDropdown] = useState(false);
 
   const handleDecadeChange = (decade) => {
@@ -26,18 +36,29 @@ export default function FilterPanel({ filters, onFilterChange }) {
   };
 
   const getSelectedDecadesLabel = () => {
-    if (filters.birthDecades.length === 0) return 'すべての年代';
-    if (filters.birthDecades.length === DECADES.length) return 'すべての年代';
+    if (filters.birthDecades.length === 0) return getTranslation('allDecades', language);
+    if (filters.birthDecades.length === DECADES.length) return getTranslation('allDecades', language);
     if (filters.birthDecades.length <= 2) return filters.birthDecades.join(', ');
-    return `${filters.birthDecades.length}個の年代を選択`;
+    return getTranslation('decadesSelected', language, filters.birthDecades.length);
+  };
+
+  const getCategoryLabel = (category) => {
+    if (language === 'ja') {
+      return category;
+    }
+    // Map Japanese categories to English labels
+    if (category === 'すべて') return getTranslation('all', language);
+    if (category === '漫画家') return getTranslation('manga', language);
+    if (category === 'アニメ監督') return getTranslation('anime', language);
+    return category;
   };
 
   return (
     <div className="filter-panel">
-      <h3 className="filter-title">フィルター</h3>
+      <h3 className="filter-title">{getTranslation('filter', language)}</h3>
       
       <div className="filter-section">
-        <label className="filter-label">カテゴリ</label>
+        <label className="filter-label">{getTranslation('category', language)}</label>
         <div className="category-buttons">
           {CATEGORIES.map(category => (
             <button
@@ -45,14 +66,14 @@ export default function FilterPanel({ filters, onFilterChange }) {
               className={`category-btn ${filters.category === category ? 'active' : ''}`}
               onClick={() => handleCategoryChange(category)}
             >
-              {category}
+              {getCategoryLabel(category)}
             </button>
           ))}
         </div>
       </div>
 
       <div className="filter-section">
-        <label className="filter-label">生年（年代）</label>
+        <label className="filter-label">{getTranslation('birthDecade', language)}</label>
         <div className="decade-dropdown-container">
           <button 
             className="decade-dropdown-btn"
@@ -65,8 +86,8 @@ export default function FilterPanel({ filters, onFilterChange }) {
           {showDecadeDropdown && (
             <div className="decade-dropdown">
               <div className="decade-actions">
-                <button onClick={handleSelectAllDecades}>すべて選択</button>
-                <button onClick={handleClearDecades}>クリア</button>
+                <button onClick={handleSelectAllDecades}>{getTranslation('selectAll', language)}</button>
+                <button onClick={handleClearDecades}>{getTranslation('clear', language)}</button>
               </div>
               <div className="decade-checkboxes">
                 {DECADES.map(decade => (
@@ -86,25 +107,25 @@ export default function FilterPanel({ filters, onFilterChange }) {
       </div>
 
       <div className="filter-section">
-        <label className="filter-label">検索</label>
+        <label className="filter-label">{getTranslation('search', language)}</label>
         <input
           type="text"
           className="search-input"
-          placeholder="作家名・作品名で検索..."
+          placeholder={getTranslation('searchPlaceholder', language)}
           value={filters.searchQuery}
           onChange={(e) => onFilterChange({ ...filters, searchQuery: e.target.value })}
         />
       </div>
 
       <div className="legend">
-        <h4 className="legend-title">凡例</h4>
+        <h4 className="legend-title">{getTranslation('legend', language)}</h4>
         <div className="legend-item">
           <span className="legend-circle manga"></span>
-          <span>漫画家</span>
+          <span>{getTranslation('manga', language)}</span>
         </div>
         <div className="legend-item">
           <span className="legend-circle anime"></span>
-          <span>アニメ監督</span>
+          <span>{getTranslation('anime', language)}</span>
         </div>
       </div>
     </div>

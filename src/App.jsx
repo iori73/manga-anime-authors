@@ -1,16 +1,20 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import JapanMap from './components/JapanMap';
 import FilterPanel from './components/FilterPanel';
 import AuthorList from './components/AuthorList';
 import AuthorCard from './components/AuthorCard';
 import authorsData from './data/authors.json';
+import { useLanguage } from './contexts/LanguageContext';
+import { getTranslation } from './utils/translations';
+import { translatePrefecture } from './utils/translationMaps';
 import './App.css';
 
 function App() {
+  const { language } = useLanguage();
   const [selectedAuthor, setSelectedAuthor] = useState(null);
   const [filters, setFilters] = useState({
     birthDecades: [],
-    category: 'すべて',
+    category: language === 'ja' ? 'すべて' : 'All',
     searchQuery: ''
   });
 
@@ -22,7 +26,8 @@ function App() {
   const filteredAuthors = useMemo(() => {
     return authorsData.filter(author => {
       // Category filter
-      if (filters.category !== 'すべて' && author.category !== filters.category) {
+      const allCategory = language === 'ja' ? 'すべて' : 'All';
+      if (filters.category !== allCategory && author.category !== filters.category) {
         return false;
       }
 
@@ -38,12 +43,15 @@ function App() {
       if (filters.searchQuery) {
         const query = filters.searchQuery.toLowerCase();
         const nameMatch = author.name.toLowerCase().includes(query) ||
-                         author.nameRomaji.toLowerCase().includes(query);
+                         author.nameRomaji.toLowerCase().includes(query) ||
+                         (author.nameEn && author.nameEn.toLowerCase().includes(query));
         const workMatch = author.works.some(work => 
           work.title.toLowerCase().includes(query) ||
-          work.titleRomaji.toLowerCase().includes(query)
+          work.titleRomaji.toLowerCase().includes(query) ||
+          (work.titleEn && work.titleEn.toLowerCase().includes(query))
         );
-        const prefectureMatch = author.prefecture.includes(filters.searchQuery);
+        const prefectureMatch = author.prefecture.includes(filters.searchQuery) ||
+                               translatePrefecture(author.prefecture, 'en').toLowerCase().includes(query);
         
         if (!nameMatch && !workMatch && !prefectureMatch) {
           return false;
@@ -52,7 +60,7 @@ function App() {
 
       return true;
     });
-  }, [filters]);
+  }, [filters, language]);
 
   const stats = useMemo(() => {
     const prefectureCounts = {};
@@ -72,12 +80,23 @@ function App() {
     };
   }, [filteredAuthors]);
 
+  // Update category filter when language changes
+  useEffect(() => {
+    if (filters.category === 'すべて' || filters.category === 'All') {
+      setFilters(prev => ({
+        ...prev,
+        category: language === 'ja' ? 'すべて' : 'All'
+      }));
+    }
+  }, [language]);
+
   return (
     <div className="app">
       <header className="header">
-        <h1 className="title">日本の漫画家・アニメ作家 出身地マップ</h1>
+        <LanguageToggle />
+        <h1 className="title">{getTranslation('title', language)}</h1>
         <p className="subtitle">
-          日本を代表するクリエイターたちの出身地を可視化
+          {getTranslation('subtitle', language)}
         </p>
       </header>
 
@@ -86,28 +105,28 @@ function App() {
           <FilterPanel filters={filters} onFilterChange={setFilters} />
           
           <div className="stats-panel">
-            <h3 className="stats-title">統計情報</h3>
+            <h3 className="stats-title">{getTranslation('statsTitle', language)}</h3>
             <div className="stat-item">
-              <span className="stat-label">表示中の作家</span>
-              <span className="stat-value">{stats.total}名</span>
+              <span className="stat-label">{getTranslation('displayedAuthors', language)}</span>
+              <span className="stat-value">{getTranslation('authorsCount', language, stats.total)}</span>
             </div>
             <div className="stat-item">
-              <span className="stat-label">漫画家</span>
-              <span className="stat-value">{stats.manga}名</span>
+              <span className="stat-label">{getTranslation('mangaArtists', language)}</span>
+              <span className="stat-value">{getTranslation('authorsCount', language, stats.manga)}</span>
             </div>
             <div className="stat-item">
-              <span className="stat-label">アニメ監督</span>
-              <span className="stat-value">{stats.anime}名</span>
+              <span className="stat-label">{getTranslation('animeDirectors', language)}</span>
+              <span className="stat-value">{getTranslation('authorsCount', language, stats.anime)}</span>
             </div>
             
             {stats.topPrefectures.length > 0 && (
               <div className="top-prefectures">
-                <h4>出身地ランキング</h4>
+                <h4>{getTranslation('birthPlaceRanking', language)}</h4>
                 <ol>
                   {stats.topPrefectures.map(([pref, count]) => (
                     <li key={pref}>
-                      <span className="pref-name">{pref}</span>
-                      <span className="pref-count">{count}名</span>
+                      <span className="pref-name">{translatePrefecture(pref, language)}</span>
+                      <span className="pref-count">{getTranslation('authorsCount', language, count)}</span>
                     </li>
                   ))}
                 </ol>
@@ -139,8 +158,27 @@ function App() {
       )}
 
       <footer className="footer">
-        <p>データは主にWikipediaを参考に作成しています</p>
+        <p>{getTranslation('footer', language)}</p>
       </footer>
+    </div>
+  );
+}
+
+function LanguageToggle() {
+  const { language, toggleLanguage } = useLanguage();
+
+  return (
+    <div className="language-toggle">
+      <span className={`lang-label ${language === 'ja' ? 'active' : ''}`}>日本語</span>
+      <label className="toggle-switch">
+        <input
+          type="checkbox"
+          checked={language === 'en'}
+          onChange={toggleLanguage}
+        />
+        <span className="toggle-slider"></span>
+      </label>
+      <span className={`lang-label ${language === 'en' ? 'active' : ''}`}>English</span>
     </div>
   );
 }
