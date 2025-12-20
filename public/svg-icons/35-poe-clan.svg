@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Victorian gothic background -->
+  <circle cx="50" cy="50" r="46" fill="#1A1A2E"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Moon -->
+    <circle cx="75" cy="25" r="15" fill="#FFFDE7"/>
+    <circle cx="80" cy="22" r="12" fill="#1A1A2E"/>
+    <!-- Rose -->
+    <circle cx="50" cy="55" r="18" fill="#8B0000"/>
+    <circle cx="50" cy="52" r="12" fill="#B71C1C"/>
+    <circle cx="50" cy="50" r="6" fill="#C62828"/>
+    <!-- Rose petals -->
+    <ellipse cx="38" cy="55" rx="8" ry="12" fill="#8B0000" transform="rotate(-30,38,55)"/>
+    <ellipse cx="62" cy="55" rx="8" ry="12" fill="#8B0000" transform="rotate(30,62,55)"/>
+    <ellipse cx="50" cy="70" rx="10" ry="8" fill="#8B0000"/>
+    <!-- Stem and leaves -->
+    <line x1="50" y1="73" x2="50" y2="95" stroke="#2E7D32" stroke-width="3"/>
+    <ellipse cx="42" cy="82" rx="8" ry="4" fill="#2E7D32" transform="rotate(-45,42,82)"/>
+    <ellipse cx="58" cy="88" rx="8" ry="4" fill="#2E7D32" transform="rotate(45,58,88)"/>
+    <!-- Vampire silhouette hint -->
+    <path d="M25 30 Q30 20 35 30 L33 40 Q30 35 27 40 Z" fill="#1A1A1A"/>
+  </g>
+</svg>

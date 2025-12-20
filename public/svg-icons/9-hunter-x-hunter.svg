@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+    <linearGradient id="hxh-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#263238"/>
+      <stop offset="100%" style="stop-color:#000"/>
+    </linearGradient>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Dark background -->
+  <circle cx="50" cy="50" r="46" fill="url(#hxh-bg)"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Hunter License -->
+    <rect x="15" y="25" width="70" height="50" rx="5" fill="#FFD700"/>
+    <rect x="18" y="28" width="64" height="44" rx="3" fill="#FFF8E1"/>
+    <!-- License text -->
+    <text x="50" y="45" font-family="Arial" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">HUNTER</text>
+    <text x="50" y="58" font-family="Arial" font-size="8" fill="#666" text-anchor="middle">LICENSE</text>
+    <!-- Star emblem -->
+    <polygon points="50,62 52,68 58,68 53,72 55,78 50,74 45,78 47,72 42,68 48,68" fill="#FFD700"/>
+    <!-- Gon's spiky hair silhouette at top -->
+    <path d="M35 15 L40 5 L45 12 L50 0 L55 12 L60 5 L65 15 L60 20 L40 20 Z" fill="#1B5E20"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+    <radialGradient id="ball-gradient" cx="30%" cy="30%">
+      <stop offset="0%" style="stop-color:#FFEB3B"/>
+      <stop offset="100%" style="stop-color:#FF9800"/>
+    </radialGradient>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Dragon Ball -->
+  <circle cx="50" cy="50" r="46" fill="url(#ball-gradient)"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Stars (4-star ball) -->
+    <polygon points="50,25 52,32 60,32 54,37 56,45 50,40 44,45 46,37 40,32 48,32" fill="#E53935"/>
+    <polygon points="35,45 37,50 43,50 38,54 40,60 35,56 30,60 32,54 27,50 33,50" fill="#E53935"/>
+    <polygon points="65,45 67,50 73,50 68,54 70,60 65,56 60,60 62,54 57,50 63,50" fill="#E53935"/>
+    <polygon points="50,60 52,67 60,67 54,72 56,80 50,75 44,80 46,72 40,67 48,67" fill="#E53935"/>
+    <!-- Shine -->
+    <ellipse cx="35" cy="35" rx="8" ry="6" fill="rgba(255,255,255,0.4)"/>
+  </g>
+</svg>

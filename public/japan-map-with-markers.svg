@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1000" viewBox="0 0 1200 1000">
+  <defs>
+    <!-- Marker clip path template -->
+    <clipPath id="marker-clip">
+      <circle cx="0" cy="0" r="18"/>
+    </clipPath>
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.25"/>
+    </filter>
+    <!-- Glow filter for selection -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="1000" fill="#ffffff"/>
+  
+  <!-- Japan Map - Simplified outline paths -->
+  <g id="japan-map" fill="#f5f5f5" stroke="#ddd" stroke-width="1">
+    <!-- Hokkaido -->
+    <path d="M980,80 Q1050,60 1100,100 Q1120,150 1100,200 Q1050,220 1000,200 Q950,180 940,140 Q950,100 980,80 Z"/>
+    
+    <!-- Honshu (Main island) -->
+    <path d="M850,220 Q900,200 950,220 Q970,260 950,300 Q920,320 900,360 
+             Q880,400 860,440 Q840,480 800,500 Q760,520 720,540 
+             Q680,560 640,580 Q600,600 560,620 Q520,640 480,660 
+             Q440,680 400,700 Q360,720 340,700 Q320,680 340,640 
+             Q360,600 400,560 Q440,520 480,480 Q520,440 560,400 
+             Q600,360 640,340 Q680,320 720,300 Q760,280 800,260 Q840,240 850,220 Z"/>
+    
+    <!-- Shikoku -->
+    <path d="M480,680 Q520,660 560,680 Q580,700 560,720 Q520,740 480,720 Q460,700 480,680 Z"/>
+    
+    <!-- Kyushu -->
+    <path d="M340,700 Q380,680 420,700 Q440,740 420,780 Q380,820 340,800 
+             Q300,780 280,740 Q280,720 300,700 Q320,690 340,700 Z"/>
+    
+    <!-- Okinawa (small islands, positioned separately) -->
+    <ellipse cx="180" cy="920" rx="30" ry="15"/>
+  </g>
+  
+  <!-- More detailed Japan outline for better appearance -->
+  <g id="japan-detailed" fill="#f8f4f0" stroke="#ccc" stroke-width="0.5" opacity="0">
+    <!-- This layer can be enabled for more detail -->
+  </g>
+  
+  <!-- Author Markers -->
+  <g id="markers">
+    
+    <!-- 1. 手塚治虫 - 大阪府 -->
+    <g transform="translate(456, 584)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/1.jpg"/>
+    </g>
+    
+    <!-- 2. 鳥山明 - 愛知県 -->
+    <g transform="translate(548, 540)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/2.jpg"/>
+    </g>
+    
+    <!-- 3. 宮崎駿 - 東京都 -->
+    <g transform="translate(680, 468)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/3.jpg"/>
+    </g>
+    
+    <!-- 4. 尾田栄一郎 - 熊本県 -->
+    <g transform="translate(296, 756)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/4.jpg"/>
+    </g>
+    
+    <!-- 5. 井上雄彦 - 鹿児島県 -->
+    <g transform="translate(260, 832)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/5.jpg"/>
+    </g>
+    
+    <!-- 6. 荒木飛呂彦 - 宮城県 -->
+    <g transform="translate(752, 296)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/6.jpg"/>
+    </g>
+    
+    <!-- 7. 高橋留美子 - 新潟県 -->
+    <g transform="translate(620, 360)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/7.jpg"/>
+    </g>
+    
+    <!-- 8. 藤子・F・不二雄 - 富山県 -->
+    <g transform="translate(544, 404)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/8.jpg"/>
+    </g>
+    
+    <!-- 9. 冨樫義博 - 山形県 -->
+    <g transform="translate(700, 320)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/9.jpg"/>
+    </g>
+    
+    <!-- 10. 岸本斉史 - 岡山県 -->
+    <g transform="translate(408, 576)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/10.jpg"/>
+    </g>
+    
+    <!-- 11. 久保帯人 - 広島県 -->
+    <g transform="translate(360, 600)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/11.jpg"/>
+    </g>
+    
+    <!-- 12. 諫山創 - 大分県 -->
+    <g transform="translate(332, 712)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/12.jpg"/>
+    </g>
+    
+    <!-- 13. 藤本タツキ - 秋田県 -->
+    <g transform="translate(688, 260)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/13.jpg"/>
+    </g>
+    
+    <!-- 14. 吾峠呼世晴 - 福岡県 -->
+    <g transform="translate(284, 684)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/14.jpg"/>
+    </g>
+    
+    <!-- 15. 芥見下々 - 岩手県 -->
+    <g transform="translate(740, 244)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/15.jpg"/>
+    </g>
+    
+    <!-- 16. 青山剛昌 - 鳥取県 -->
+    <g transform="translate(392, 548)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/16.jpg"/>
+    </g>
+    
+    <!-- 17. あだち充 - 群馬県 -->
+    <g transform="translate(620, 420)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/17.jpg"/>
+    </g>
+    
+    <!-- 18. 高橋陽一 - 東京都 -->
+    <g transform="translate(695, 480)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/18.jpg"/>
+    </g>
+    
+    <!-- 19. 車田正美 - 東京都 -->
+    <g transform="translate(665, 456)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/19.jpg"/>
+    </g>
+    
+    <!-- 20. 武内直子 - 山梨県 -->
+    <g transform="translate(612, 476)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/20.jpg"/>
+    </g>
+    
+    <!-- 21. CLAMP - 大阪府 -->
+    <g transform="translate(468, 596)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/21.jpg"/>
+    </g>
+    
+    <!-- 22. 浦沢直樹 - 東京都 -->
+    <g transform="translate(710, 468)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/22.jpg"/>
+    </g>
+    
+    <!-- 23. 三浦建太郎 - 千葉県 -->
+    <g transform="translate(728, 500)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/23.jpg"/>
+    </g>
+    
+    <!-- 24. 北条司 - 福岡県 -->
+    <g transform="translate(272, 672)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/24.jpg"/>
+    </g>
+    
+    <!-- 25. 原哲夫 - 東京都 -->
+    <g transform="translate(695, 444)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/25.jpg"/>
+    </g>
+    
+    <!-- 26. 空知英秋 - 北海道 -->
+    <g transform="translate(1000, 120)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/26.jpg"/>
+    </g>
+    
+    <!-- 27. 荒川弘 - 北海道 -->
+    <g transform="translate(1040, 140)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/27.jpg"/>
+    </g>
+    
+    <!-- 28. 大友克洋 - 宮城県 -->
+    <g transform="translate(768, 308)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/28.jpg"/>
+    </g>
+    
+    <!-- 29. 高畑勲 - 三重県 -->
+    <g transform="translate(504, 612)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/29.jpg"/>
+    </g>
+    
+    <!-- 30. 庵野秀明 - 山口県 -->
+    <g transform="translate(316, 640)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/30.jpg"/>
+    </g>
+    
+    <!-- 31. 押井守 - 東京都 -->
+    <g transform="translate(650, 480)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/31.jpg"/>
+    </g>
+    
+    <!-- 32. 今敏 - 北海道 -->
+    <g transform="translate(1020, 100)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/32.jpg"/>
+    </g>
+    
+    <!-- 33. 新海誠 - 長野県 -->
+    <g transform="translate(572, 448)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/33.jpg"/>
+    </g>
+    
+    <!-- 34. 細田守 - 富山県 -->
+    <g transform="translate(528, 392)" class="marker anime">
+      <circle r="22" fill="#e74c3c" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/34.jpg"/>
+    </g>
+    
+    <!-- 35. 萩尾望都 - 福岡県 -->
+    <g transform="translate(260, 696)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/35.jpg"/>
+    </g>
+    
+    <!-- 36. 矢沢あい - 兵庫県 -->
+    <g transform="translate(432, 556)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/36.jpg"/>
+    </g>
+    
+    <!-- 37. 羽海野チカ - 東京都 -->
+    <g transform="translate(725, 456)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/37.jpg"/>
+    </g>
+    
+    <!-- 38. ONE - 新潟県 -->
+    <g transform="translate(604, 348)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/38.jpg"/>
+    </g>
+    
+    <!-- 39. 永井豪 - 石川県 -->
+    <g transform="translate(504, 400)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/39.jpg"/>
+    </g>
+    
+    <!-- 40. 松本零士 - 福岡県 -->
+    <g transform="translate(248, 660)" class="marker manga">
+      <circle r="22" fill="#3498db" filter="url(#shadow)"/>
+      <circle r="20" fill="#fff"/>
+      <image x="-18" y="-18" width="36" height="36" clip-path="url(#marker-clip)" preserveAspectRatio="xMidYMid slice" xlink:href="images/40.jpg"/>
+    </g>
+    
+  </g>
+  
+  <!-- Legend -->
+  <g id="legend" transform="translate(40, 880)">
+    <rect x="0" y="0" width="200" height="80" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+    <g transform="translate(20, 25)">
+      <circle r="10" fill="#3498db"/>
+      <text x="20" y="5" font-family="sans-serif" font-size="14" fill="#333">漫画家 (Manga Artist)</text>
+    </g>
+    <g transform="translate(20, 55)">
+      <circle r="10" fill="#e74c3c"/>
+      <text x="20" y="5" font-family="sans-serif" font-size="14" fill="#333">アニメ監督 (Anime Director)</text>
+    </g>
+  </g>
+  
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Stone wall background -->
+  <circle cx="50" cy="50" r="46" fill="#795548"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Wall bricks pattern -->
+    <rect x="5" y="5" width="20" height="12" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+    <rect x="27" y="5" width="20" height="12" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+    <rect x="49" y="5" width="20" height="12" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+    <rect x="71" y="5" width="20" height="12" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+    <!-- Wings of Freedom emblem -->
+    <ellipse cx="50" cy="55" rx="35" ry="30" fill="#1565C0"/>
+    <!-- White wing -->
+    <path d="M50 35 L30 55 L35 60 L45 50 L50 65 Z" fill="#fff"/>
+    <!-- Blue wing -->
+    <path d="M50 35 L70 55 L65 60 L55 50 L50 65 Z" fill="#1A237E"/>
+    <!-- Survey Corps text -->
+    <text x="50" y="90" font-family="Arial" font-size="8" fill="#FFD700" text-anchor="middle">調査兵団</text>
+  </g>
+</svg>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作家カードSVGエクスポート</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Zen+Maru+Gothic:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      padding: 20px;
+      background: #f5f5f5;
+      margin: 0;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 24px;
+    }
+    .controls {
+      margin-bottom: 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 14px;
+      cursor: pointer;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-family: inherit;
+    }
+    button:hover { background: #2980b9; }
+    button:disabled { background: #ccc; cursor: not-allowed; }
+    button.secondary {
+      background: #95a5a6;
+    }
+    button.secondary:hover { background: #7f8c8d; }
+    .status {
+      padding: 10px 15px;
+      background: #e8f4fd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .cards-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .card-wrapper {
+      position: relative;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      gap: 16px;
+      height: 120px;
+    }
+    .card-image {
+      width: 100px;
+      height: 100px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      flex-shrink: 0;
+    }
+    .card-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+    .card-name {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #2c3e50;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .card-name-en {
+      font-size: 13px;
+      font-weight: 350;
+      color: #7f8c8d;
+    }
+    .card-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 500;
+      width: fit-content;
+      margin-top: 4px;
+    }
+    .card-badge.manga {
+      background: rgba(52, 152, 219, 0.1);
+      color: #3498db;
+    }
+    .card-badge.anime {
+      background: rgba(231, 76, 60, 0.1);
+      color: #e74c3c;
+    }
+    .download-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      padding: 4px 8px;
+      font-size: 11px;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .card-wrapper:hover .download-btn {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>作家カード SVGエクスポート</h1>
+  <div class="controls">
+    <button id="downloadAllBtn" onclick="downloadAllCards()" disabled>📥 全カードをダウンロード（ZIP）</button>
+    <button id="downloadCombinedBtn" onclick="downloadCombinedSVG()" disabled>📥 一覧SVGをダウンロード</button>
+    <span id="status" class="status">画像を読み込み中...</span>
+  </div>
+  
+  <div id="cards" class="cards-container"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script>
+    const authors = [
+      { id: 1, name: "手塚治虫", nameEn: "Osamu Tezuka", category: "漫画家" },
+      { id: 2, name: "鳥山明", nameEn: "Akira Toriyama", category: "漫画家" },
+      { id: 3, name: "宮崎駿", nameEn: "Hayao Miyazaki", category: "アニメ監督" },
+      { id: 4, name: "尾田栄一郎", nameEn: "Eiichiro Oda", category: "漫画家" },
+      { id: 5, name: "井上雄彦", nameEn: "Takehiko Inoue", category: "漫画家" },
+      { id: 6, name: "荒木飛呂彦", nameEn: "Hirohiko Araki", category: "漫画家" },
+      { id: 7, name: "高橋留美子", nameEn: "Rumiko Takahashi", category: "漫画家" },
+      { id: 8, name: "藤子・F・不二雄", nameEn: "Fujiko F. Fujio", category: "漫画家" },
+      { id: 9, name: "冨樫義博", nameEn: "Yoshihiro Togashi", category: "漫画家" },
+      { id: 10, name: "岸本斉史", nameEn: "Masashi Kishimoto", category: "漫画家" },
+      { id: 11, name: "久保帯人", nameEn: "Tite Kubo", category: "漫画家" },
+      { id: 12, name: "諫山創", nameEn: "Hajime Isayama", category: "漫画家" },
+      { id: 13, name: "藤本タツキ", nameEn: "Tatsuki Fujimoto", category: "漫画家" },
+      { id: 14, name: "吾峠呼世晴", nameEn: "Koyoharu Gotouge", category: "漫画家" },
+      { id: 15, name: "芥見下々", nameEn: "Gege Akutami", category: "漫画家" },
+      { id: 16, name: "青山剛昌", nameEn: "Gosho Aoyama", category: "漫画家" },
+      { id: 17, name: "あだち充", nameEn: "Mitsuru Adachi", category: "漫画家" },
+      { id: 18, name: "高橋陽一", nameEn: "Yoichi Takahashi", category: "漫画家" },
+      { id: 19, name: "車田正美", nameEn: "Masami Kurumada", category: "漫画家" },
+      { id: 20, name: "武内直子", nameEn: "Naoko Takeuchi", category: "漫画家" },
+      { id: 21, name: "CLAMP", nameEn: "CLAMP", category: "漫画家" },
+      { id: 22, name: "浦沢直樹", nameEn: "Naoki Urasawa", category: "漫画家" },
+      { id: 23, name: "三浦建太郎", nameEn: "Kentaro Miura", category: "漫画家" },
+      { id: 24, name: "北条司", nameEn: "Tsukasa Hojo", category: "漫画家" },
+      { id: 25, name: "原哲夫", nameEn: "Tetsuo Hara", category: "漫画家" },
+      { id: 26, name: "空知英秋", nameEn: "Hideaki Sorachi", category: "漫画家" },
+      { id: 27, name: "荒川弘", nameEn: "Hiromu Arakawa", category: "漫画家" },
+      { id: 28, name: "大友克洋", nameEn: "Katsuhiro Otomo", category: "漫画家" },
+      { id: 29, name: "高畑勲", nameEn: "Isao Takahata", category: "アニメ監督" },
+      { id: 30, name: "庵野秀明", nameEn: "Hideaki Anno", category: "アニメ監督" },
+      { id: 31, name: "押井守", nameEn: "Mamoru Oshii", category: "アニメ監督" },
+      { id: 32, name: "今敏", nameEn: "Satoshi Kon", category: "アニメ監督" },
+      { id: 33, name: "新海誠", nameEn: "Makoto Shinkai", category: "アニメ監督" },
+      { id: 34, name: "細田守", nameEn: "Mamoru Hosoda", category: "アニメ監督" },
+      { id: 35, name: "萩尾望都", nameEn: "Moto Hagio", category: "漫画家" },
+      { id: 36, name: "矢沢あい", nameEn: "Ai Yazawa", category: "漫画家" },
+      { id: 37, name: "羽海野チカ", nameEn: "Chica Umino", category: "漫画家" },
+      { id: 38, name: "ONE", nameEn: "ONE", category: "漫画家" },
+      { id: 39, name: "永井豪", nameEn: "Go Nagai", category: "漫画家" },
+      { id: 40, name: "松本零士", nameEn: "Leiji Matsumoto", category: "漫画家" }
+    ];
+
+    const imageCache = {};
+    
+    async function imageToBase64(url) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          canvas.width = img.width || 200;
+          canvas.height = img.height || 200;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0);
+          try {
+            resolve(canvas.toDataURL('image/jpeg', 0.85));
+          } catch (e) { reject(e); }
+        };
+        img.onerror = reject;
+        img.src = url;
+      });
+    }
+
+    function generateCardSVG(author, base64Image) {
+      const isAnime = author.category === 'アニメ監督';
+      const badgeColor = isAnime ? '#e74c3c' : '#3498db';
+      const badgeBgColor = isAnime ? 'rgba(231, 76, 60, 0.1)' : 'rgba(52, 152, 219, 0.1)';
+      
+      return `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+     width="320" height="120" viewBox="0 0 320 120">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+    <clipPath id="img-clip">
+      <rect x="10" y="10" width="100" height="100" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+  
+  <rect width="320" height="120" fill="white" rx="8" ry="8"/>
+  
+  <g filter="url(#shadow)">
+    <rect x="10" y="10" width="100" height="100" rx="12" ry="12" fill="white"/>
+  </g>
+  
+  <image x="10" y="10" width="100" height="100" 
+         clip-path="url(#img-clip)"
+         preserveAspectRatio="xMidYMid slice"
+         href="${base64Image}"/>
+  
+  <g transform="translate(126, 10)">
+    <text x="0" y="28" 
+          font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+          font-size="22" font-weight="700" fill="#2c3e50">
+      ${author.name}
+    </text>
+    
+    <text x="0" y="52" 
+          font-family="'Noto Sans JP', sans-serif" 
+          font-size="13" font-weight="350" fill="#7f8c8d">
+      ${author.nameEn}
+    </text>
+    
+    <rect x="0" y="62" width="${author.category.length * 12 + 24}" height="26" 
+          rx="13" ry="13" fill="${badgeBgColor}"/>
+    <text x="12" y="80" 
+          font-family="'Noto Sans JP', sans-serif" 
+          font-size="12" font-weight="500" fill="${badgeColor}">
+      ${author.category}
+    </text>
+  </g>
+</svg>`;
+    }
+
+    function renderCards() {
+      const container = document.getElementById('cards');
+      container.innerHTML = authors.map(author => {
+        const isAnime = author.category === 'アニメ監督';
+        return `
+          <div class="card-wrapper" data-id="${author.id}">
+            <div class="card">
+              <img class="card-image" src="images/${author.id}.jpg" alt="${author.name}">
+              <div class="card-info">
+                <div class="card-name">${author.name}</div>
+                <div class="card-name-en">${author.nameEn}</div>
+                <span class="card-badge ${isAnime ? 'anime' : 'manga'}">${author.category}</span>
+              </div>
+            </div>
+            <button class="download-btn" onclick="downloadSingleCard(${author.id})">📥 SVG</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function preloadImages() {
+      const status = document.getElementById('status');
+      
+      for (let i = 0; i < authors.length; i++) {
+        const author = authors[i];
+        status.textContent = `画像を読み込み中... ${i + 1}/${authors.length}`;
+        try {
+          imageCache[author.id] = await imageToBase64(`images/${author.id}.jpg`);
+        } catch (e) {
+          console.warn(`Failed to load image for ${author.id}`, e);
+          imageCache[author.id] = null;
+        }
+      }
+      
+      status.textContent = '✅ 準備完了！';
+      document.getElementById('downloadAllBtn').disabled = false;
+      document.getElementById('downloadCombinedBtn').disabled = false;
+    }
+
+    async function downloadSingleCard(id) {
+      const author = authors.find(a => a.id === id);
+      if (!author) return;
+      
+      let base64 = imageCache[id];
+      if (!base64) {
+        try {
+          base64 = await imageToBase64(`images/${id}.jpg`);
+        } catch (e) {
+          base64 = '';
+        }
+      }
+      
+      const svg = generateCardSVG(author, base64);
+      const blob = new Blob([svg], { type: 'image/svg+xml' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${author.id}-${author.nameEn.toLowerCase().replace(/[^a-z0-9]/g, '-')}.svg`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    async function downloadAllCards() {
+      const status = document.getElementById('status');
+      status.textContent = 'ZIPを作成中...';
+      
+      const zip = new JSZip();
+      
+      authors.forEach(author => {
+        const base64 = imageCache[author.id] || '';
+        const svg = generateCardSVG(author, base64);
+        const filename = `${author.id}-${author.nameEn.toLowerCase().replace(/[^a-z0-9]/g, '-')}.svg`;
+        zip.file(filename, svg);
+      });
+      
+      const blob = await zip.generateAsync({ type: 'blob' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'author-cards.zip';
+      a.click();
+      URL.revokeObjectURL(url);
+      
+      status.textContent = '✅ ダウンロード完了！';
+    }
+
+    function downloadCombinedSVG() {
+      const cardWidth = 320;
+      const cardHeight = 120;
+      const cols = 4;
+      const gap = 20;
+      const rows = Math.ceil(authors.length / cols);
+      const totalWidth = cols * cardWidth + (cols - 1) * gap + 40;
+      const totalHeight = rows * cardHeight + (rows - 1) * gap + 40;
+      
+      let cardsContent = '';
+      let clipPaths = '';
+      
+      authors.forEach((author, index) => {
+        const col = index % cols;
+        const row = Math.floor(index / cols);
+        const x = 20 + col * (cardWidth + gap);
+        const y = 20 + row * (cardHeight + gap);
+        
+        const isAnime = author.category === 'アニメ監督';
+        const badgeColor = isAnime ? '#e74c3c' : '#3498db';
+        const badgeBgColor = isAnime ? 'rgba(231, 76, 60, 0.1)' : 'rgba(52, 152, 219, 0.1)';
+        const base64 = imageCache[author.id] || '';
+        
+        clipPaths += `<clipPath id="clip-${author.id}"><rect x="${x + 10}" y="${y + 10}" width="100" height="100" rx="12"/></clipPath>`;
+        
+        cardsContent += `
+    <g transform="translate(${x}, ${y})">
+      <rect width="${cardWidth}" height="${cardHeight}" fill="white" rx="8" filter="url(#card-shadow)"/>
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" rx="12" fill="white"/>
+      </g>
+      <image x="10" y="10" width="100" height="100" clip-path="url(#clip-${author.id})" preserveAspectRatio="xMidYMid slice" href="${base64}"/>
+      <g transform="translate(126, 10)">
+        <text x="0" y="28" font-family="'Zen Maru Gothic', sans-serif" font-size="22" font-weight="700" fill="#2c3e50">${author.name}</text>
+        <text x="0" y="52" font-family="'Noto Sans JP', sans-serif" font-size="13" font-weight="350" fill="#7f8c8d">${author.nameEn}</text>
+        <rect x="0" y="62" width="${author.category.length * 12 + 24}" height="26" rx="13" fill="${badgeBgColor}"/>
+        <text x="12" y="80" font-family="'Noto Sans JP', sans-serif" font-size="12" font-weight="500" fill="${badgeColor}">${author.category}</text>
+      </g>
+    </g>`;
+      });
+      
+      const svg = `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+     width="${totalWidth}" height="${totalHeight}" viewBox="0 0 ${totalWidth} ${totalHeight}">
+  <defs>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <filter id="img-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+    ${clipPaths}
+  </defs>
+  <rect width="${totalWidth}" height="${totalHeight}" fill="#f5f5f5"/>
+  ${cardsContent}
+</svg>`;
+      
+      const blob = new Blob([svg], { type: 'image/svg+xml' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'all-author-cards.svg';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    renderCards();
+    preloadImages();
+  </script>
+</body>
+</html>

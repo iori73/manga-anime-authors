@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Wasteland background -->
+  <circle cx="50" cy="50" r="46" fill="#8B4513"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Desert/wasteland -->
+    <ellipse cx="50" cy="85" rx="50" ry="20" fill="#D2691E"/>
+    <!-- Big Dipper constellation (北斗七星) -->
+    <circle cx="30" cy="20" r="3" fill="#fff"/>
+    <circle cx="40" cy="25" r="3" fill="#fff"/>
+    <circle cx="50" cy="22" r="3" fill="#fff"/>
+    <circle cx="60" cy="28" r="3" fill="#fff"/>
+    <circle cx="68" cy="38" r="3" fill="#fff"/>
+    <circle cx="72" cy="50" r="3" fill="#fff"/>
+    <circle cx="65" cy="58" r="3" fill="#fff"/>
+    <!-- Connect stars -->
+    <line x1="30" y1="20" x2="40" y2="25" stroke="#fff" stroke-width="1" opacity="0.5"/>
+    <line x1="40" y1="25" x2="50" y2="22" stroke="#fff" stroke-width="1" opacity="0.5"/>
+    <line x1="50" y1="22" x2="60" y2="28" stroke="#fff" stroke-width="1" opacity="0.5"/>
+    <line x1="60" y1="28" x2="68" y2="38" stroke="#fff" stroke-width="1" opacity="0.5"/>
+    <line x1="68" y1="38" x2="72" y2="50" stroke="#fff" stroke-width="1" opacity="0.5"/>
+    <line x1="72" y1="50" x2="65" y2="58" stroke="#fff" stroke-width="1" opacity="0.5"/>
+    <!-- Fist -->
+    <ellipse cx="35" cy="55" rx="15" ry="18" fill="#FFE4C4"/>
+    <rect x="25" y="70" width="20" height="15" rx="3" fill="#FFE4C4"/>
+    <!-- Seven scars -->
+    <circle cx="30" cy="50" r="2" fill="#E53935"/>
+    <circle cx="38" cy="48" r="2" fill="#E53935"/>
+    <circle cx="35" cy="55" r="2" fill="#E53935"/>
+    <circle cx="42" cy="55" r="2" fill="#E53935"/>
+    <circle cx="32" cy="62" r="2" fill="#E53935"/>
+    <circle cx="40" cy="62" r="2" fill="#E53935"/>
+    <circle cx="36" cy="68" r="2" fill="#E53935"/>
+  </g>
+</svg>

@@ -1,0 +1,1901 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+     width="1380" height="1420" viewBox="0 0 1380 1420">
+  <defs>
+    <!-- Card shadow -->
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <!-- Image shadow -->
+    <filter id="img-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+    
+      <clipPath id="img-clip-1">
+        <rect x="30" y="30" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-2">
+        <rect x="370" y="30" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-3">
+        <rect x="710" y="30" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-4">
+        <rect x="1050" y="30" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-5">
+        <rect x="30" y="170" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-6">
+        <rect x="370" y="170" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-7">
+        <rect x="710" y="170" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-8">
+        <rect x="1050" y="170" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-9">
+        <rect x="30" y="310" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-10">
+        <rect x="370" y="310" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-11">
+        <rect x="710" y="310" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-12">
+        <rect x="1050" y="310" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-13">
+        <rect x="30" y="450" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-14">
+        <rect x="370" y="450" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-15">
+        <rect x="710" y="450" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-16">
+        <rect x="1050" y="450" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-17">
+        <rect x="30" y="590" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-18">
+        <rect x="370" y="590" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-19">
+        <rect x="710" y="590" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-20">
+        <rect x="1050" y="590" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-21">
+        <rect x="30" y="730" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-22">
+        <rect x="370" y="730" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-23">
+        <rect x="710" y="730" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-24">
+        <rect x="1050" y="730" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-25">
+        <rect x="30" y="870" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-26">
+        <rect x="370" y="870" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-27">
+        <rect x="710" y="870" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-28">
+        <rect x="1050" y="870" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-29">
+        <rect x="30" y="1010" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-30">
+        <rect x="370" y="1010" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-31">
+        <rect x="710" y="1010" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-32">
+        <rect x="1050" y="1010" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-33">
+        <rect x="30" y="1150" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-34">
+        <rect x="370" y="1150" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-35">
+        <rect x="710" y="1150" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-36">
+        <rect x="1050" y="1150" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-37">
+        <rect x="30" y="1290" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-38">
+        <rect x="370" y="1290" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-39">
+        <rect x="710" y="1290" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+      <clipPath id="img-clip-40">
+        <rect x="1050" y="1290" width="100" height="100" rx="12" ry="12"/>
+      </clipPath>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1380" height="1420" fill="#f5f5f5"/>
+  
+  <!-- Cards -->
+  
+    <!-- Card 1: 手塚治虫 -->
+    <g transform="translate(20, 20)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-1)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/1.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          手塚治虫
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Osamu Tezuka
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 2: 鳥山明 -->
+    <g transform="translate(360, 20)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-2)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/2.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          鳥山明
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Akira Toriyama
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 3: 宮崎駿 -->
+    <g transform="translate(700, 20)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-3)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/3.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          宮崎駿
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Hayao Miyazaki
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 4: 尾田栄一郎 -->
+    <g transform="translate(1040, 20)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-4)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/4.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          尾田栄一郎
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Eiichiro Oda
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 5: 井上雄彦 -->
+    <g transform="translate(20, 160)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-5)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/5.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          井上雄彦
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Takehiko Inoue
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 6: 荒木飛呂彦 -->
+    <g transform="translate(360, 160)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-6)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/6.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          荒木飛呂彦
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Hirohiko Araki
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 7: 高橋留美子 -->
+    <g transform="translate(700, 160)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-7)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/7.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          高橋留美子
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Rumiko Takahashi
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 8: 藤子・F・不二雄 -->
+    <g transform="translate(1040, 160)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-8)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/8.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          藤子・F・不二雄
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Fujiko F. Fujio
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 9: 冨樫義博 -->
+    <g transform="translate(20, 300)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-9)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/9.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          冨樫義博
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Yoshihiro Togashi
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 10: 岸本斉史 -->
+    <g transform="translate(360, 300)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-10)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/10.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          岸本斉史
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Masashi Kishimoto
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 11: 久保帯人 -->
+    <g transform="translate(700, 300)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-11)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/11.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          久保帯人
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Tite Kubo
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 12: 諫山創 -->
+    <g transform="translate(1040, 300)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-12)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/12.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          諫山創
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Hajime Isayama
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 13: 藤本タツキ -->
+    <g transform="translate(20, 440)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-13)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/13.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          藤本タツキ
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Tatsuki Fujimoto
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 14: 吾峠呼世晴 -->
+    <g transform="translate(360, 440)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-14)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/14.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          吾峠呼世晴
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Koyoharu Gotouge
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 15: 芥見下々 -->
+    <g transform="translate(700, 440)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-15)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/15.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          芥見下々
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Gege Akutami
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 16: 青山剛昌 -->
+    <g transform="translate(1040, 440)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-16)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/16.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          青山剛昌
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Gosho Aoyama
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 17: あだち充 -->
+    <g transform="translate(20, 580)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-17)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/17.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          あだち充
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Mitsuru Adachi
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 18: 高橋陽一 -->
+    <g transform="translate(360, 580)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-18)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/18.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          高橋陽一
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Yoichi Takahashi
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 19: 車田正美 -->
+    <g transform="translate(700, 580)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-19)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/19.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          車田正美
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Masami Kurumada
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 20: 武内直子 -->
+    <g transform="translate(1040, 580)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-20)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/20.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          武内直子
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Naoko Takeuchi
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 21: CLAMP -->
+    <g transform="translate(20, 720)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-21)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/21.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          CLAMP
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          CLAMP
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 22: 浦沢直樹 -->
+    <g transform="translate(360, 720)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-22)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/22.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          浦沢直樹
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Naoki Urasawa
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 23: 三浦建太郎 -->
+    <g transform="translate(700, 720)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-23)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/23.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          三浦建太郎
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Kentaro Miura
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 24: 北条司 -->
+    <g transform="translate(1040, 720)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-24)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/24.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          北条司
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Tsukasa Hojo
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 25: 原哲夫 -->
+    <g transform="translate(20, 860)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-25)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/25.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          原哲夫
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Tetsuo Hara
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 26: 空知英秋 -->
+    <g transform="translate(360, 860)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-26)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/26.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          空知英秋
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Hideaki Sorachi
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 27: 荒川弘 -->
+    <g transform="translate(700, 860)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-27)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/27.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          荒川弘
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Hiromu Arakawa
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 28: 大友克洋 -->
+    <g transform="translate(1040, 860)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-28)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/28.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          大友克洋
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Katsuhiro Otomo
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 29: 高畑勲 -->
+    <g transform="translate(20, 1000)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-29)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/29.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          高畑勲
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Isao Takahata
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 30: 庵野秀明 -->
+    <g transform="translate(360, 1000)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-30)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/30.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          庵野秀明
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Hideaki Anno
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 31: 押井守 -->
+    <g transform="translate(700, 1000)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-31)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/31.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          押井守
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Mamoru Oshii
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 32: 今敏 -->
+    <g transform="translate(1040, 1000)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-32)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/32.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          今敏
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Satoshi Kon
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 33: 新海誠 -->
+    <g transform="translate(20, 1140)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-33)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/33.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          新海誠
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Makoto Shinkai
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 34: 細田守 -->
+    <g transform="translate(360, 1140)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-34)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/34.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          細田守
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Mamoru Hosoda
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="84" height="26" 
+              rx="13" ry="13" fill="rgba(231, 76, 60, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#e74c3c">
+          アニメ監督
+        </text>
+      </g>
+    </g>
+    <!-- Card 35: 萩尾望都 -->
+    <g transform="translate(700, 1140)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-35)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/35.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          萩尾望都
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Moto Hagio
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 36: 矢沢あい -->
+    <g transform="translate(1040, 1140)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-36)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/36.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          矢沢あい
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Ai Yazawa
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 37: 羽海野チカ -->
+    <g transform="translate(20, 1280)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-37)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/37.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          羽海野チカ
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Chica Umino
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 38: ONE -->
+    <g transform="translate(360, 1280)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-38)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/38.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          ONE
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          ONE
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 39: 永井豪 -->
+    <g transform="translate(700, 1280)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-39)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/39.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          永井豪
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Go Nagai
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+    <!-- Card 40: 松本零士 -->
+    <g transform="translate(1040, 1280)">
+      <!-- Card background with shadow -->
+      <rect width="320" height="120" fill="white" rx="8" ry="8" 
+            filter="url(#card-shadow)"/>
+      
+      <!-- Image container with shadow -->
+      <g filter="url(#img-shadow)">
+        <rect x="10" y="10" width="100" height="100" 
+              rx="12" ry="12" fill="white"/>
+      </g>
+      
+      <!-- Author image -->
+      <image x="10" y="10" width="100" height="100" 
+             clip-path="url(#img-clip-40)"
+             preserveAspectRatio="xMidYMid slice"
+             href="../images/40.jpg"/>
+      
+      <!-- Text container -->
+      <g transform="translate(126, 10)">
+        <!-- Japanese name -->
+        <text x="0" y="28" 
+              font-family="'Zen Maru Gothic', 'Hiragino Kaku Gothic ProN', sans-serif" 
+              font-size="22" font-weight="700" fill="#2c3e50">
+          松本零士
+        </text>
+        
+        <!-- English name -->
+        <text x="0" y="52" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="13" font-weight="350" fill="#7f8c8d">
+          Leiji Matsumoto
+        </text>
+        
+        <!-- Category badge -->
+        <rect x="0" y="62" width="60" height="26" 
+              rx="13" ry="13" fill="rgba(52, 152, 219, 0.1)"/>
+        <text x="12" y="80" 
+              font-family="'Noto Sans JP', sans-serif" 
+              font-size="12" font-weight="500" fill="#3498db">
+          漫画家
+        </text>
+      </g>
+    </g>
+</svg>

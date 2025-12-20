@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Punk rock black background -->
+  <circle cx="50" cy="50" r="46" fill="#1A1A1A"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Strawberry pattern (Nana K's favorite) -->
+    <ellipse cx="25" cy="30" rx="8" ry="10" fill="#E53935"/>
+    <circle cx="23" cy="28" r="1" fill="#FFEB3B"/>
+    <circle cx="27" cy="32" r="1" fill="#FFEB3B"/>
+    <path d="M23 22 Q25 18 27 22" fill="#4CAF50"/>
+    <ellipse cx="75" cy="70" rx="8" ry="10" fill="#E53935"/>
+    <circle cx="73" cy="68" r="1" fill="#FFEB3B"/>
+    <circle cx="77" cy="72" r="1" fill="#FFEB3B"/>
+    <path d="M73 62 Q75 58 77 62" fill="#4CAF50"/>
+    <!-- NANA text (punk style) -->
+    <text x="50" y="55" font-family="Arial Black" font-size="24" fill="#fff" text-anchor="middle">NANA</text>
+    <!-- Lotus flower outline -->
+    <path d="M50 70 Q40 65 35 75 Q40 72 45 78 Q48 72 50 78 Q52 72 55 78 Q60 72 65 75 Q60 65 50 70 Z" fill="none" stroke="#FF69B4" stroke-width="2"/>
+    <!-- Guitar silhouette -->
+    <ellipse cx="80" cy="40" rx="8" ry="12" fill="#4A4A4A"/>
+    <rect x="78" y="20" width="4" height="15" fill="#4A4A4A"/>
+    <rect x="76" y="15" width="8" height="6" fill="#4A4A4A"/>
+  </g>
+</svg>

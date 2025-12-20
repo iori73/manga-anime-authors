@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Blood red background -->
+  <circle cx="50" cy="50" r="46" fill="#B71C1C"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Chainsaw blade from head -->
+    <rect x="46" y="5" width="8" height="45" fill="#78909C"/>
+    <!-- Chainsaw teeth -->
+    <polygon points="42,10 46,10 46,15 42,12" fill="#455A64"/>
+    <polygon points="42,18 46,18 46,23 42,20" fill="#455A64"/>
+    <polygon points="42,26 46,26 46,31 42,28" fill="#455A64"/>
+    <polygon points="42,34 46,34 46,39 42,36" fill="#455A64"/>
+    <polygon points="42,42 46,42 46,47 42,44" fill="#455A64"/>
+    <polygon points="54,10 58,12 58,15 54,15" fill="#455A64"/>
+    <polygon points="54,18 58,20 58,23 54,23" fill="#455A64"/>
+    <polygon points="54,26 58,28 58,31 54,31" fill="#455A64"/>
+    <polygon points="54,34 58,36 58,39 54,39" fill="#455A64"/>
+    <polygon points="54,42 58,44 58,47 54,47" fill="#455A64"/>
+    <!-- Denji's head -->
+    <ellipse cx="50" cy="65" rx="22" ry="25" fill="#FFE0B2"/>
+    <!-- Eyes -->
+    <circle cx="42" cy="60" r="6" fill="#FFD54F"/>
+    <circle cx="58" cy="60" r="6" fill="#FFD54F"/>
+    <circle cx="42" cy="60" r="3" fill="#000"/>
+    <circle cx="58" cy="60" r="3" fill="#000"/>
+    <!-- Sharp teeth smile -->
+    <path d="M35 75 L40 70 L45 75 L50 70 L55 75 L60 70 L65 75" fill="none" stroke="#000" stroke-width="3"/>
+  </g>
+</svg>

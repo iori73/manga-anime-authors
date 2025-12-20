@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (red for anime director) -->
+  <circle cx="50" cy="50" r="48" fill="#e74c3c"/>
+  <!-- Purple/green Eva background -->
+  <circle cx="50" cy="50" r="46" fill="#4A148C"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Eva Unit 01 head shape -->
+    <path d="M50 10 L35 25 L30 50 L35 75 L45 85 L55 85 L65 75 L70 50 L65 25 Z" fill="#7B1FA2"/>
+    <!-- Horn -->
+    <polygon points="50,5 45,20 55,20" fill="#8BC34A"/>
+    <!-- Eyes -->
+    <polygon points="35,40 45,35 45,50 35,55" fill="#8BC34A"/>
+    <polygon points="65,40 55,35 55,50 65,55" fill="#8BC34A"/>
+    <!-- Green stripes -->
+    <rect x="38" y="55" width="5" height="25" fill="#8BC34A"/>
+    <rect x="57" y="55" width="5" height="25" fill="#8BC34A"/>
+    <!-- NERV logo hint -->
+    <path d="M50 88 L45 95 L55 95 Z" fill="#E53935"/>
+    <!-- Orange accents -->
+    <circle cx="35" cy="30" r="3" fill="#FF9800"/>
+    <circle cx="65" cy="30" r="3" fill="#FF9800"/>
+  </g>
+</svg>

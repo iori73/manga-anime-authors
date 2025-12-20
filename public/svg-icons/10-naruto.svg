@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (blue for manga) -->
+  <circle cx="50" cy="50" r="48" fill="#3498db"/>
+  <!-- Orange background -->
+  <circle cx="50" cy="50" r="46" fill="#FF6F00"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Konoha leaf symbol -->
+    <path d="M50 15 
+             Q65 25 70 45 
+             Q75 55 65 70 
+             Q55 80 50 85 
+             Q45 80 35 70 
+             Q25 55 30 45 
+             Q35 25 50 15 Z" 
+          fill="none" stroke="#000" stroke-width="4"/>
+    <!-- Spiral in center -->
+    <path d="M50 35 
+             Q60 40 58 50 
+             Q56 58 50 60 
+             Q44 58 42 50 
+             Q44 42 50 45
+             Q54 48 52 52
+             Q50 54 48 52" 
+          fill="none" stroke="#000" stroke-width="3"/>
+    <!-- Headband -->
+    <rect x="10" y="42" width="80" height="16" fill="#1565C0"/>
+    <rect x="25" y="44" width="50" height="12" fill="#B0BEC5"/>
+    <!-- Konoha symbol on headband -->
+    <path d="M50 46 Q55 48 54 52 Q52 55 50 54 Q48 55 46 52 Q45 48 50 46 Z" fill="none" stroke="#000" stroke-width="1.5"/>
+  </g>
+</svg>

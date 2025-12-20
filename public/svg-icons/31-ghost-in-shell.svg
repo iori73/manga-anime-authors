@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Border circle (red for anime director) -->
+  <circle cx="50" cy="50" r="48" fill="#e74c3c"/>
+  <!-- Cyber blue background -->
+  <circle cx="50" cy="50" r="46" fill="#0D47A1"/>
+  <g clip-path="url(#circle-clip)">
+    <!-- Digital matrix rain -->
+    <text x="10" y="20" font-family="monospace" font-size="8" fill="#00E676" opacity="0.5">01101</text>
+    <text x="30" y="35" font-family="monospace" font-size="8" fill="#00E676" opacity="0.5">10010</text>
+    <text x="60" y="25" font-family="monospace" font-size="8" fill="#00E676" opacity="0.5">11001</text>
+    <text x="75" y="40" font-family="monospace" font-size="8" fill="#00E676" opacity="0.5">00110</text>
+    <!-- Major's face silhouette -->
+    <ellipse cx="50" cy="55" rx="22" ry="28" fill="#1565C0"/>
+    <!-- Cyber eyes -->
+    <rect x="35" y="48" width="12" height="4" fill="#00E676"/>
+    <rect x="53" y="48" width="12" height="4" fill="#00E676"/>
+    <!-- Circuit lines on face -->
+    <line x1="30" y1="55" x2="35" y2="52" stroke="#00E676" stroke-width="1"/>
+    <line x1="65" y1="52" x2="70" y2="55" stroke="#00E676" stroke-width="1"/>
+    <line x1="45" y1="70" x2="50" y2="75" stroke="#00E676" stroke-width="1"/>
+    <line x1="55" y1="70" x2="50" y2="75" stroke="#00E676" stroke-width="1"/>
+    <!-- Section 9 logo hint -->
+    <circle cx="50" cy="85" r="8" fill="none" stroke="#fff" stroke-width="2"/>
+    <text x="50" y="88" font-family="Arial" font-size="8" fill="#fff" text-anchor="middle">9</text>
+  </g>
+</svg>
