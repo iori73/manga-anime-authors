@@ -2,8 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import * as d3 from 'd3';
 import * as topojson from 'topojson-client';
 import prefectureCentroidsData from '../data/japan.json';
+import { useLanguage } from '../contexts/LanguageContext';
 
 export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
+  const { language } = useLanguage();
   const svgRef = useRef(null);
   const containerRef = useRef(null);
   const zoomRef = useRef(null);
@@ -271,12 +273,13 @@ export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
         .style('opacity', 0)
         .attr('transform', `translate(0, ${-MARKER_RADIUS - 20})`);
 
+      const displayName = language === 'en' ? author.nameEn : author.name;
       const tooltipText = tooltip.append('text')
         .attr('text-anchor', 'middle')
         .attr('font-size', '11px')
         .attr('font-weight', 'bold')
         .attr('fill', '#333')
-        .text(author.name);
+        .text(displayName);
 
       const bbox = tooltipText.node().getBBox();
       
@@ -395,7 +398,7 @@ export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
       }
     };
 
-  }, [authors, dimensions, onAuthorSelect, selectedAuthor, japanGeoData, MARKER_RADIUS, MARKER_IMAGE_SIZE]);
+  }, [authors, dimensions, onAuthorSelect, selectedAuthor, japanGeoData, MARKER_RADIUS, MARKER_IMAGE_SIZE, language]);
 
   const handleZoomIn = () => {
     if (svgRef.current && zoomRef.current) {
@@ -445,10 +448,10 @@ export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
       className="japan-map-container"
     >
       <div className="zoom-controls">
-        <button onClick={handleZoomIn} title="ズームイン">+</button>
+        <button onClick={handleZoomIn} title={language === 'en' ? 'Zoom In' : 'ズームイン'}>+</button>
         <span className="zoom-level">{Math.round(currentZoom * 100)}%</span>
-        <button onClick={handleZoomOut} title="ズームアウト">−</button>
-        <button onClick={handleReset} className="reset-btn" title="リセット">↺</button>
+        <button onClick={handleZoomOut} title={language === 'en' ? 'Zoom Out' : 'ズームアウト'}>−</button>
+        <button onClick={handleReset} className="reset-btn" title={language === 'en' ? 'Reset' : 'リセット'}>↺</button>
       </div>
       
       <svg

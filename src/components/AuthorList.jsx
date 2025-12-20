@@ -57,6 +57,7 @@ export default function AuthorList({ authors, onAuthorSelect, selectedAuthor }) 
     if (regionAuthors.length === 0) return null;
 
     const isExpanded = expandedRegions.includes(region.id);
+    const displayRegionName = language === 'en' ? region.nameEn : region.name;
 
     return (
       <div className="region-section">
@@ -64,7 +65,7 @@ export default function AuthorList({ authors, onAuthorSelect, selectedAuthor }) 
           className="region-header"
           onClick={() => toggleRegion(region.id)}
         >
-          <span className="region-title">{region.name}</span>
+          <span className="region-title">{displayRegionName}</span>
           <span className="region-count">{getTranslation('authorsCount', language, regionAuthors.length)}</span>
           <span className={`region-arrow ${isExpanded ? 'expanded' : ''}`}>▼</span>
         </button>
