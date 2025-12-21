@@ -8,6 +8,7 @@ import { useLanguage } from './contexts/LanguageContext';
 import { getTranslation } from './utils/translations';
 import { translatePrefecture } from './utils/translationMaps';
 import './App.css';
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   const { language } = useLanguage();
@@ -160,6 +161,8 @@ function App() {
       <footer className="footer">
         <p>{getTranslation('footer', language)}</p>
       </footer>
+
+      <Analytics />
     </div>
   );
 }
