@@ -204,8 +204,45 @@
 
 /* Responsive adjustments */
 @media (max-width: 640px) {
+  .author-list-container {
+    max-height: none;
+    padding: 1rem;
+  }
+
+  .author-list-header h3 {
+    font-size: 1rem;
+  }
+
+  .view-toggle {
+    gap: 0.25rem;
+  }
+
+  .toggle-btn {
+    padding: 0.5rem 0.75rem;
+    min-height: 36px;
+  }
+
   .region-grid, .simple-grid {
     grid-template-columns: 1fr; /* Stack on mobile */
+    gap: 0.6rem;
+  }
+
+  .region-header {
+    padding: 0.9rem 1rem;
+    min-height: 48px;
+  }
+
+  .author-grid-item {
+    padding: 1rem;
+    min-height: 60px;
+  }
+
+  .author-item-name {
+    font-size: 1rem;
+  }
+
+  .author-item-meta {
+    font-size: 0.85rem;
   }
 }
 

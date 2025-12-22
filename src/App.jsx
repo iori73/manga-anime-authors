@@ -13,6 +13,7 @@ import { Analytics } from "@vercel/analytics/react"
 function App() {
   const { language } = useLanguage();
   const [selectedAuthor, setSelectedAuthor] = useState(null);
+  const [showStats, setShowStats] = useState(false);
   const [filters, setFilters] = useState({
     birthDecades: [],
     category: language === 'ja' ? 'すべて' : 'All',
@@ -105,7 +106,15 @@ function App() {
         <aside className="sidebar">
           <FilterPanel filters={filters} onFilterChange={setFilters} />
           
-          <div className="stats-panel">
+          <button 
+            className="stats-toggle-mobile"
+            onClick={() => setShowStats(!showStats)}
+          >
+            <span>{getTranslation('statsTitle', language)}</span>
+            <span className={`toggle-arrow ${showStats ? 'expanded' : ''}`}>▼</span>
+          </button>
+          
+          <div className={`stats-panel ${showStats ? 'expanded' : ''}`}>
             <h3 className="stats-title">{getTranslation('statsTitle', language)}</h3>
             <div className="stat-item">
               <span className="stat-label">{getTranslation('displayedAuthors', language)}</span>

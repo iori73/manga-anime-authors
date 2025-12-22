@@ -15,10 +15,11 @@ export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
   const [currentZoom, setCurrentZoom] = useState(1);
   const [japanGeoData, setJapanGeoData] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
+  const [isMobile, setIsMobile] = useState(false);
 
-  // マーカーの基本サイズ（小さくして重なりを軽減）
-  const MARKER_RADIUS = 14;
-  const MARKER_IMAGE_SIZE = MARKER_RADIUS * 2 - 4;
+  // マーカーの基本サイズ（SP: 24×24, PC: 28×28）
+  const MARKER_RADIUS = isMobile ? 12 : 14;
+  const MARKER_IMAGE_SIZE = MARKER_RADIUS * 2 - (isMobile ? 2 : 4);
 
   // Load Japan map data from online source
   useEffect(() => {
@@ -99,7 +100,14 @@ export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
     const handleResize = () => {
       if (containerRef.current) {
         const { width } = containerRef.current.getBoundingClientRect();
-        setDimensions({ width: Math.max(600, width), height: Math.max(500, width * 0.875) });
+        const mobile = width < 480;
+        setIsMobile(mobile);
+        const minWidth = mobile ? width : 600;
+        const aspectRatio = mobile ? 1.2 : 0.875;
+        setDimensions({ 
+          width: Math.max(minWidth, width), 
+          height: Math.max(mobile ? 350 : 500, width * aspectRatio) 
+        });
       }
     };
     
