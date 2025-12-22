@@ -301,11 +301,81 @@ export default function JapanMap({ authors, onAuthorSelect, selectedAuthor }) {
         .attr('filter', 'drop-shadow(0 1px 2px rgba(0,0,0,0.2))');
     });
 
+    // Track touch events to prevent accidental clicks during pan/zoom
+    const touchData = new Map(); // Store touch data per marker
+    const TOUCH_MOVE_THRESHOLD = 10; // pixels
+    const TOUCH_TIME_THRESHOLD = 300; // ms
+
     // Add event handlers
     markerGroups
       .on('click', (event, d) => {
+        // Only handle click on desktop (not from touch events)
+        if (event.pointerType === 'mouse' || (!event.touches && !event.changedTouches)) {
+          event.stopPropagation();
+          event.preventDefault();
+          onAuthorSelect(d.author);
+        }
+      })
+      .on('touchstart', function(event, d) {
+        // Ignore if it's a multi-touch (pinch zoom)
+        if (event.touches.length > 1) {
+          return;
+        }
         event.stopPropagation();
-        onAuthorSelect(d.author);
+        const touch = event.touches[0];
+        const touchId = touch.identifier;
+        touchData.set(touchId, {
+          startTime: Date.now(),
+          startPos: { x: touch.clientX, y: touch.clientY },
+          marker: d,
+          hasMoved: false
+        });
+      })
+      .on('touchmove', function(event, d) {
+        // Track movement to detect drags
+        if (event.touches.length > 1) {
+          return;
+        }
+        const touch = event.touches[0];
+        const touchId = touch.identifier;
+        const data = touchData.get(touchId);
+        if (data) {
+          // Mark that touch has moved
+          data.hasMoved = true;
+        }
+      })
+      .on('touchend', function(event, d) {
+        // Ignore if it's a multi-touch
+        if (event.changedTouches.length > 1) {
+          touchData.clear();
+          return;
+        }
+        event.stopPropagation();
+        const touch = event.changedTouches[0];
+        const touchId = touch.identifier;
+        const data = touchData.get(touchId);
+        
+        if (data && data.marker.id === d.author.id && !data.hasMoved) {
+          const touchDuration = Date.now() - data.startTime;
+          const endPos = { x: touch.clientX, y: touch.clientY };
+          const dx = Math.abs(endPos.x - data.startPos.x);
+          const dy = Math.abs(endPos.y - data.startPos.y);
+          
+          // Only trigger if it was a tap (not a drag) and quick enough
+          if (dx < TOUCH_MOVE_THRESHOLD && dy < TOUCH_MOVE_THRESHOLD && touchDuration < TOUCH_TIME_THRESHOLD) {
+            event.preventDefault();
+            onAuthorSelect(d.author);
+          }
+        }
+        touchData.delete(touchId);
+      })
+      .on('touchcancel', function(event, d) {
+        // Clear touch data on cancel
+        if (event.changedTouches) {
+          event.changedTouches.forEach(touch => {
+            touchData.delete(touch.identifier);
+          });
+        }
       })
       .on('mouseenter', function(event, d) {
         // Raise this marker to top

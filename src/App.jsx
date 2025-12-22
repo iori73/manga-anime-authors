@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, useRef } from 'react';
 import JapanMap from './components/JapanMap';
 import FilterPanel from './components/FilterPanel';
 import AuthorList from './components/AuthorList';
@@ -14,6 +14,7 @@ function App() {
   const { language } = useLanguage();
   const [selectedAuthor, setSelectedAuthor] = useState(null);
   const [showStats, setShowStats] = useState(false);
+  const scrollPositionRef = useRef({ x: 0, y: 0 });
   const [filters, setFilters] = useState({
     birthDecades: [],
     category: language === 'ja' ? 'すべて' : 'All',
@@ -92,6 +93,39 @@ function App() {
     }
   }, [language]);
 
+  // Cleanup: restore body scroll when component unmounts
+  useEffect(() => {
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, []);
+
+  // Save scroll position when opening author card
+  const handleAuthorSelect = (author) => {
+    scrollPositionRef.current = {
+      x: window.scrollX || window.pageXOffset,
+      y: window.scrollY || window.pageYOffset
+    };
+    // Prevent body scroll when bottom sheet is open
+    document.body.style.overflow = 'hidden';
+    setSelectedAuthor(author);
+  };
+
+  // Restore scroll position when closing author card
+  const handleAuthorClose = () => {
+    setSelectedAuthor(null);
+    // Re-enable body scroll
+    document.body.style.overflow = '';
+    // Use requestAnimationFrame to ensure DOM has updated
+    requestAnimationFrame(() => {
+      window.scrollTo({
+        top: scrollPositionRef.current.y,
+        left: scrollPositionRef.current.x,
+        behavior: 'auto' // Instant scroll, not smooth
+      });
+    });
+  };
+
   return (
     <div className="app">
       <header className="header">
@@ -148,13 +182,13 @@ function App() {
         <main className="map-area">
           <JapanMap 
             authors={filteredAuthors}
-            onAuthorSelect={setSelectedAuthor}
+            onAuthorSelect={handleAuthorSelect}
             selectedAuthor={selectedAuthor}
           />
           
           <AuthorList 
             authors={filteredAuthors}
-            onAuthorSelect={setSelectedAuthor}
+            onAuthorSelect={handleAuthorSelect}
             selectedAuthor={selectedAuthor}
           />
         </main>
@@ -163,7 +197,7 @@ function App() {
       {selectedAuthor && (
         <AuthorCard 
           author={selectedAuthor} 
-          onClose={() => setSelectedAuthor(null)} 
+          onClose={handleAuthorClose} 
         />
       )}
 
